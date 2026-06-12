@@ -1,134 +1,6 @@
 {
   "data": [
     {
-      "Projekt": "Produkty kosmetyczne do golenia",
-      "Nr projektu": "16/Exol/2020"
-    },
-    {
-      "Projekt": "Antypespiranty",
-      "Nr projektu": "17/Exol/2020"
-    },
-    {
-      "Projekt": "Chemal OA-7R",
-      "Nr projektu": "20/Exol/2020"
-    },
-    {
-      "Projekt": "Chemfac PB-136R, EXOfos PB-136B",
-      "Nr projektu": "21/Exol/2020"
-    },
-    {
-      "Projekt": "Chemfac PB-184 modyfikacja",
-      "Nr projektu": "22/Exol/2020"
-    },
-    {
-      "Projekt": "Nowy niskocząsteczkowy emulsyfikator  pentanu w poliolu poliestrowym:  odpowiednik Rokafenol N8P7",
-      "Nr projektu": "4/KR/2020"
-    },
-    {
-      "Projekt": "Nowy wysokocząsteczkowy emulsyfikator/kompatybilizator  pentanu w poliestrze:  Odpowiednik EP4031.01",
-      "Nr projektu": "5/KR/2020"
-    },
-    {
-      "Projekt": "Kwas ABS/2",
-      "Nr projektu": "23/Exol/2020"
-    },
-    {
-      "Projekt": "Zamiennik wywoływacza z Fuji",
-      "Nr projektu": "24/Exol/2020"
-    },
-    {
-      "Projekt": "ROSULfan A70 (ROSULfan A70R)",
-      "Nr projektu": "25/Exol/2020"
-    },
-    {
-      "Projekt": "Sulfoburstzynian DOSS w etanolu",
-      "Nr projektu": "26/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAnol TMP3",
-      "Nr projektu": "27/Exol/2020"
-    },
-    {
-      "Projekt": "Tallow Diamine Ethoxylate 3 mole",
-      "Nr projektu": "28/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAcet HR40G",
-      "Nr projektu": "30/Exol/2020"
-    },
-    {
-      "Projekt": "Polikol 400PF",
-      "Nr projektu": "32/Exol/2020"
-    },
-    {
-      "Projekt": "Exomer 188PF / Poloxamer 188",
-      "Nr projektu": "33/Exol/2020"
-    },
-    {
-      "Projekt": "413P_Rosulfan OD_mix C8-C10",
-      "Nr projektu": "34/Exol/2020"
-    },
-    {
-      "Projekt": "Modyfikacja MOS - end capping - 3 genaracja MOS",
-      "Nr projektu": "4/Lubs/2020"
-    },
-    {
-      "Projekt": "Rokolub AD 246 zmiana technologii",
-      "Nr projektu": "1/KF/2020"
-    },
-    {
-      "Projekt": "Ceryfikat Koszerności produktów w Syntezie",
-      "Nr projektu": "5/Lubs/2020"
-    },
-    {
-      "Projekt": "FCH008",
-      "Nr projektu": "2/Prodex/2020"
-    },
-    {
-      "Projekt": "Rokolub FR T-46 supreme - ready to use product",
-      "Nr projektu": "6/Lubs/2020"
-    },
-    {
-      "Projekt": "Zamiennik Lutensol AO3(= ROKAnol ID3)",
-      "Nr projektu": "7/Lubs/2020"
-    },
-    {
-      "Projekt": "C16 - C18 label free low foaming profile emulsifiers",
-      "Nr projektu": "8/Lubs/2020"
-    },
-    {
-      "Projekt": "Rokopol DE2020 reaktywny diol dla firmy EOC",
-      "Nr projektu": "6/KR/2020"
-    },
-    {
-      "Projekt": "ROKAmina K30 CE",
-      "Nr projektu": "39/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAmer PP1000",
-      "Nr projektu": "40/Exol/2020"
-    },
-    {
-      "Projekt": "Zmiana konserwantu w EXOsoft L3/40",
-      "Nr projektu": "41/Exol/2020"
-    },
-    {
-      "Projekt": "Zamiennik ROKAnolu IT9W",
-      "Nr projektu": "42/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAnol LP610",
-      "Nr projektu": "43/Exol/2020"
-    },
-    {
-      "Projekt": "Wymiana emulgatora w Rokrylu KSP",
-      "Nr projektu": "45/Exol/2020"
-    },
-    {
-      "Projekt": "Zamiennik Triton DF-16",
-      "Nr projektu": "47/Exol/2020"
-    },
-    {
       "Projekt": "ROKAmina K30KA",
       "Nr projektu": "48/Exol/2020"
     },
@@ -1061,16 +933,16 @@
       "Nr projektu": "38/Exol/2021"
     },
     {
-      "Projekt": "Rokacet R18",
-      "Nr projektu": "39/Exol/2021"
-    },
-    {
       "Projekt": "SULFOROKAnol L227/1AL - problemy z osadem",
       "Nr projektu": "41/Exol/2021"
     },
     {
       "Projekt": "EXOfos PB-083",
       "Nr projektu": "43/Exol/2021"
+    },
+    {
+      "Projekt": "ROKAnol T25 płatki - niestabilne pH",
+      "Nr projektu": "44/Exol/2021"
     },
     {
       "Projekt": "Crosslinker 1",
@@ -1095,6 +967,10 @@
     {
       "Projekt": "poliol PET w VISCO",
       "Nr projektu": "6/KR/2021"
+    },
+    {
+      "Projekt": "SULFOROKAnol L170/1LD MB - niski dioksan",
+      "Nr projektu": "52/Exol/2021"
     },
     {
       "Projekt": "ROKAcet 400MO",
@@ -1189,6 +1065,10 @@
       "Nr projektu": "78/Exol/2021"
     },
     {
+      "Projekt": "Aplikacja serii EXOfos PB w branży agro",
+      "Nr projektu": "79/Exol/2021"
+    },
+    {
       "Projekt": "Rokester oparty o surowce pochodzenia naturalnego",
       "Nr projektu": "2/PU/2021"
     },
@@ -1227,6 +1107,14 @@
     {
       "Projekt": "Alkoksylowany pentaerytrytol o liczbie hydroksylowej około 440 mgKOH/g",
       "Nr projektu": "12/KR/2021"
+    },
+    {
+      "Projekt": "EXOstat 187/50DC - Antystatyki proszkowe",
+      "Nr projektu": "88/Exol/2021"
+    },
+    {
+      "Projekt": "Zamiennika Emulsonu AG18C",
+      "Nr projektu": "91/Exol/2021"
     },
     {
       "Projekt": "Zamiennika Geronolu TEB25 - EXOemul A4",
@@ -1293,6 +1181,10 @@
       "Nr projektu": "112/Exol/2021"
     },
     {
+      "Projekt": "Wysokohydroksylowy i funkcyjny poliester dla Coatings na kwasie bio bursztynowycm",
+      "Nr projektu": "3/PU/2021"
+    },
+    {
       "Projekt": "ROKAfenol D40/70",
       "Nr projektu": "113/Exol/2021"
     },
@@ -1303,6 +1195,10 @@
     {
       "Projekt": "SULFOROKAnol C270/1",
       "Nr projektu": "116/Exol/2021"
+    },
+    {
+      "Projekt": "diflufenikan 500 SC",
+      "Nr projektu": "117/Exol/2021"
     },
     {
       "Projekt": "Zamiennik Polyglycol EO/PO butylether 2000",
@@ -1347,6 +1243,10 @@
     {
       "Projekt": "Zamiennik  ATLOX METASPERSE 500L",
       "Nr projektu": "126/Exol/2021"
+    },
+    {
+      "Projekt": "EXOdis AG-13 - Zamiennik ATLOX 4913",
+      "Nr projektu": "128/Exol/2021"
     },
     {
       "Projekt": "EXOfos PB-1810",
@@ -1449,6 +1349,10 @@
       "Nr projektu": "5/Exol/2022"
     },
     {
+      "Projekt": "ROKAmin SR25/45 Etoksylowana amina łojowa + 25EO, 45% aktywnej",
+      "Nr projektu": "7/Exol/2022"
+    },
+    {
       "Projekt": "Low OH polyester polyol for flex faced lamination - low emulsifying properties",
       "Nr projektu": "2/PU/2022"
     },
@@ -1467,6 +1371,14 @@
     {
       "Projekt": "Chemal TDA-6P3",
       "Nr projektu": "15/Exol/2022"
+    },
+    {
+      "Projekt": "Zamiana NDM na IP",
+      "Nr projektu": "3/KR/2022"
+    },
+    {
+      "Projekt": "Zastosowanie gliceryn niższej czystości",
+      "Nr projektu": "4/KR/2022"
     },
     {
       "Projekt": "Poliester do apliakcji piany sztywnej, wolny od związków nonylfenolu-Rokester DP NV 2416.X",
@@ -1605,8 +1517,20 @@
       "Nr projektu": "8/Lubs/2022"
     },
     {
+      "Projekt": "Zamiennik produktu Tamol NN9104",
+      "Nr projektu": "5/KF/2022"
+    },
+    {
+      "Projekt": "Zamiennik produktu Tamol NN 8906",
+      "Nr projektu": "6/KF/2022"
+    },
+    {
       "Projekt": "Rokolub 50-B-460",
       "Nr projektu": "10/Lubs/2022"
+    },
+    {
+      "Projekt": "sól potasowa NSF - Zamiennik Disperdente 254",
+      "Nr projektu": "7/KF/2022"
     },
     {
       "Projekt": "Zamiennik Dispersogen LFH",
@@ -1695,6 +1619,10 @@
     {
       "Projekt": "SDBS branched 23%",
       "Nr projektu": "74/Exol/2022"
+    },
+    {
+      "Projekt": "ROKAnol LP170",
+      "Nr projektu": "76/Exol/2022"
     },
     {
       "Projekt": "Niskotemperaturowy PIR dla paneli metoda ciągła- Gór-Stal",
@@ -1977,6 +1905,10 @@
       "Nr projektu": "4/Lubs/2023"
     },
     {
+      "Projekt": "ROKAnol LP2125 Zamiennik Prevol 936",
+      "Nr projektu": "60/Exol/2023"
+    },
+    {
       "Projekt": "Strabag - dodatki do asfaltu drogowego",
       "Nr projektu": "61/Exol/2023"
     },
@@ -2057,6 +1989,10 @@
       "Nr projektu": "29/KR/2023"
     },
     {
+      "Projekt": "ROKAmer B3200 - Zamiennik Toximul 8320",
+      "Nr projektu": "90/Exol/2023"
+    },
+    {
       "Projekt": "Dobór inhibitora korozji do formulacji czyszczącej",
       "Nr projektu": "91/Exol/2023"
     },
@@ -2073,8 +2009,16 @@
       "Nr projektu": "94/Exol/2023"
     },
     {
+      "Projekt": "EXOstab PE600 Zamiennik Polyglykol PR600",
+      "Nr projektu": "95/Exol/2023"
+    },
+    {
       "Projekt": "Zamiennik Plurafac LF 305",
       "Nr projektu": "96/Exol/2023"
+    },
+    {
+      "Projekt": "Zamiennik Propetal 120",
+      "Nr projektu": "97/Exol/2023"
     },
     {
       "Projekt": "Zamiennik odpieniacza dla biogazowni",
@@ -2121,6 +2065,10 @@
       "Nr projektu": "36/KR/2023"
     },
     {
+      "Projekt": "ROKAnol LP120 -> Alkoksylat dla Baur Gaebel",
+      "Nr projektu": "107/Exol/2023"
+    },
+    {
       "Projekt": "Nowa wersja Active Play AS H 8008 o zmniejszonych właściwościach pieniących.",
       "Nr projektu": "37/KR/2023"
     },
@@ -2147,6 +2095,10 @@
     {
       "Projekt": "Zamiennik Aerosol TR-70",
       "Nr projektu": "114/Exol/2023"
+    },
+    {
+      "Projekt": "Odpieniacze dla firmy Skuma",
+      "Nr projektu": "118/Exol/2023"
     },
     {
       "Projekt": "ROKAnol UD10",
@@ -2337,6 +2289,10 @@
       "Nr projektu": "17/KR/2024"
     },
     {
+      "Projekt": "ROKAnol IT10R",
+      "Nr projektu": "57/Exol/2024"
+    },
+    {
       "Projekt": "3M Francja - poliol DMC MW6000 g/mol EO15-20wt% by DMC dla klejów",
       "Nr projektu": "18/KR/2024"
     },
@@ -2351,6 +2307,10 @@
     {
       "Projekt": "Wymiana fluorosurfaktantów w koncentratach pianotwórczych",
       "Nr projektu": "76/Exol/2024"
+    },
+    {
+      "Projekt": "EXOantifoam CPD47 - Nowy odpieniacz do PCE",
+      "Nr projektu": "77/Exol/2024"
     },
     {
       "Projekt": "SULFOROKAnol IT330 - wytrącanie kryształków",
@@ -2389,12 +2349,20 @@
       "Nr projektu": "91/Exol/2024"
     },
     {
+      "Projekt": "Modyfikacja ROKAnolu RZ11P4 dla Nando",
+      "Nr projektu": "94/Exol/2024"
+    },
+    {
       "Projekt": "Modyfikacja ROKAnolu RZ4P11",
       "Nr projektu": "95/Exol/2024"
     },
     {
       "Projekt": "Rocrete NAK / Rocem EXP",
       "Nr projektu": "9/KF/2024"
+    },
+    {
+      "Projekt": "Kantor dla",
+      "Nr projektu": "99/Exol/2024"
     },
     {
       "Projekt": "EXOsoft PO30 (synteza na oleju z Fater)",
@@ -2407,6 +2375,10 @@
     {
       "Projekt": "Próbki referencyjne - kompleks lubrykantów",
       "Nr projektu": "3/Lubs/2024"
+    },
+    {
+      "Projekt": "Dobór surfaktantów do kwasów humusowych - nawóz",
+      "Nr projektu": "110/Exol/2024"
     },
     {
       "Projekt": "Rokolub 50-B-220",
@@ -2445,6 +2417,10 @@
       "Nr projektu": "134/Exol/2024"
     },
     {
+      "Projekt": "Chemax PEG-600/85",
+      "Nr projektu": "136/Exol/2024"
+    },
+    {
       "Projekt": "DOSS70GP na ETS",
       "Nr projektu": "137/Exol/2024"
     },
@@ -2477,6 +2453,10 @@
       "Nr projektu": "6/KL/2025"
     },
     {
+      "Projekt": "Wybielanie Rosulfan L/PH",
+      "Nr projektu": "9/Exol/2025"
+    },
+    {
       "Projekt": "Zamiennik Lutensol TO10",
       "Nr projektu": "11/Exol/2025"
     },
@@ -2495,6 +2475,10 @@
     {
       "Projekt": "Estry fosforowe bez fosfin",
       "Nr projektu": "22/Exol/2025"
+    },
+    {
+      "Projekt": "Polikol 6000/15",
+      "Nr projektu": "23/Exol/2025"
     },
     {
       "Projekt": "Półprodukty do ROKAnoli LP opartych o surowce krzepnące",
@@ -2541,6 +2525,10 @@
       "Nr projektu": "17/KL/2025"
     },
     {
+      "Projekt": "ROKAnol D4",
+      "Nr projektu": "74/Exol/2025"
+    },
+    {
       "Projekt": "Thorion 1 - fosforanu bis(2,2,2-trifluoroetylo) magnezu – Mg(BTFEP)2",
       "Nr projektu": "3/KF/2025"
     },
@@ -2551,6 +2539,14 @@
     {
       "Projekt": "ROKAnol IT3P",
       "Nr projektu": "92/Exol/2025"
+    },
+    {
+      "Projekt": "Blendy dla Europachemica",
+      "Nr projektu": "102/Exol/2025"
+    },
+    {
+      "Projekt": "TEA roztwór w DEG",
+      "Nr projektu": "104/Exol/2025"
     },
     {
       "Projekt": "Libramul-IPA (ABS-IPA)",
@@ -2607,6 +2603,10 @@
     {
       "Projekt": "ROKAmid MRZ4 - PEG-4 Rapeseedamide",
       "Nr projektu": "9/Exol/2018"
+    },
+    {
+      "Projekt": "Rosulfan TEA",
+      "Nr projektu": "22/Exol/2018"
     },
     {
       "Projekt": "Rokanol S20",
@@ -2685,10 +2685,6 @@
       "Nr projektu": "3/Exol/2019"
     },
     {
-      "Projekt": "Formulacje na Mezotrionie",
-      "Nr projektu": "4/Exol/2019"
-    },
-    {
       "Projekt": "Rokanol LP610, C6-C10 EO+PO",
       "Nr projektu": "6/Exol/2019"
     },
@@ -2757,10 +2753,6 @@
       "Nr projektu": "9/KF/2019"
     },
     {
-      "Projekt": "Rokacet RZ10",
-      "Nr projektu": "82/Exol/2019"
-    },
-    {
       "Projekt": "ROKwin 80 - Synteza w niższej temperaturze",
       "Nr projektu": "83/Exol/2019"
     },
@@ -2823,10 +2815,6 @@
     {
       "Projekt": "N-tlenek Cocamidopropyloaminy",
       "Nr projektu": "114/Exol/2019"
-    },
-    {
-      "Projekt": "ROKAmer ED57 - Zamiennik Kemelix D501",
-      "Nr projektu": "117/Exol/2019"
     },
     {
       "Projekt": "Rokanol LN75/50 (farma grade)",
@@ -3093,16 +3081,16 @@
       "Nr projektu": "37/Exol/2021"
     },
     {
+      "Projekt": "Rokacet R18",
+      "Nr projektu": "39/Exol/2021"
+    },
+    {
       "Projekt": "Zamiana startera w 30P1 i D450",
       "Nr projektu": "40/Exol/2021"
     },
     {
       "Projekt": "EXOfos PT-K",
       "Nr projektu": "42/Exol/2021"
-    },
-    {
-      "Projekt": "ROKAnol T25 płatki - niestabilne pH",
-      "Nr projektu": "44/Exol/2021"
     },
     {
       "Projekt": "Akceptacja nowych dostawców aminy do produkcji ROKAminy K30B",
@@ -3115,10 +3103,6 @@
     {
       "Projekt": "Zamiennik środka gaśniczego Deteor ME 3%",
       "Nr projektu": "51/Exol/2021"
-    },
-    {
-      "Projekt": "SULFOROKAnol L170/1LD MB - niski dioksan",
-      "Nr projektu": "52/Exol/2021"
     },
     {
       "Projekt": "ROKAmina K40HC dla L'Oreal",
@@ -3153,10 +3137,6 @@
       "Nr projektu": "74/Exol/2021"
     },
     {
-      "Projekt": "Aplikacja serii EXOfos PB w branży agro",
-      "Nr projektu": "79/Exol/2021"
-    },
-    {
       "Projekt": "Optymalizacja ROKAnoli serii NL",
       "Nr projektu": "82/Exol/2021"
     },
@@ -3169,20 +3149,12 @@
       "Nr projektu": "86/Exol/2021"
     },
     {
-      "Projekt": "EXOstat 187/50DC - Antystatyki proszkowe",
-      "Nr projektu": "88/Exol/2021"
-    },
-    {
       "Projekt": "ROKAnol GT6",
       "Nr projektu": "89/Exol/2021"
     },
     {
       "Projekt": "ROKAmer R3100",
       "Nr projektu": "90/Exol/2021"
-    },
-    {
-      "Projekt": "Zamiennika Emulsonu AG18C",
-      "Nr projektu": "91/Exol/2021"
     },
     {
       "Projekt": "Zamiennik Chemstat P-400",
@@ -3213,16 +3185,8 @@
       "Nr projektu": "111/Exol/2021"
     },
     {
-      "Projekt": "Wysokohydroksylowy i funkcyjny poliester dla Coatings na kwasie bio bursztynowycm",
-      "Nr projektu": "3/PU/2021"
-    },
-    {
       "Projekt": "\"DETEOR ME 3%- optymalizacja kosztów wytworzenia, - poprawa stabilności w -10°C\"\"\"",
       "Nr projektu": "115/Exol/2021"
-    },
-    {
-      "Projekt": "diflufenikan 500 SC",
-      "Nr projektu": "117/Exol/2021"
     },
     {
       "Projekt": "Solubilizatory dla Polystylex",
@@ -3247,10 +3211,6 @@
     {
       "Projekt": "EXOdis AG-94 - Zamiennik ATLOX 4894",
       "Nr projektu": "127/Exol/2021"
-    },
-    {
-      "Projekt": "EXOdis AG-13 - Zamiennik ATLOX 4913",
-      "Nr projektu": "128/Exol/2021"
     },
     {
       "Projekt": "ROKAnol TSP20 - Zamiennik Emulsogen TS200",
@@ -3309,10 +3269,6 @@
       "Nr projektu": "6/Exol/2022"
     },
     {
-      "Projekt": "ROKAmin SR25/45 Etoksylowana amina łojowa + 25EO, 45% aktywnej",
-      "Nr projektu": "7/Exol/2022"
-    },
-    {
       "Projekt": "ROKAfenol PN7K- modyfikacja na ROKAfenolu N8LA",
       "Nr projektu": "8/Exol/2022"
     },
@@ -3341,20 +3297,12 @@
       "Nr projektu": "14/Exol/2022"
     },
     {
-      "Projekt": "Zamiana NDM na IP",
-      "Nr projektu": "3/KR/2022"
-    },
-    {
       "Projekt": "Nanocząstki fosforu",
       "Nr projektu": "2/KF/2022"
     },
     {
       "Projekt": "ROKAnol MT7EW",
       "Nr projektu": "16/Exol/2022"
-    },
-    {
-      "Projekt": "Zastosowanie gliceryn niższej czystości",
-      "Nr projektu": "4/KR/2022"
     },
     {
       "Projekt": "Opracowanie technologii MPEG 3000",
@@ -3473,18 +3421,6 @@
       "Nr projektu": "9/Lubs/2022"
     },
     {
-      "Projekt": "Zamiennik produktu Tamol NN9104",
-      "Nr projektu": "5/KF/2022"
-    },
-    {
-      "Projekt": "Zamiennik produktu Tamol NN 8906",
-      "Nr projektu": "6/KF/2022"
-    },
-    {
-      "Projekt": "sól potasowa NSF - Zamiennik Disperdente 254",
-      "Nr projektu": "7/KF/2022"
-    },
-    {
       "Projekt": "Rokolub 50-B-680",
       "Nr projektu": "14/KR/2022"
     },
@@ -3523,10 +3459,6 @@
     {
       "Projekt": "Zamiennik Chemsulf SCO-75",
       "Nr projektu": "75/Exol/2022"
-    },
-    {
-      "Projekt": "ROKAnol LP170",
-      "Nr projektu": "76/Exol/2022"
     },
     {
       "Projekt": "Blendy EXOfos-ów _EPAW",
@@ -3865,10 +3797,6 @@
       "Nr projektu": "59/Exol/2023"
     },
     {
-      "Projekt": "ROKAnol LP2125 Zamiennik Prevol 936",
-      "Nr projektu": "60/Exol/2023"
-    },
-    {
       "Projekt": "Rokolub 50-B-80",
       "Nr projektu": "6/Lubs/2023"
     },
@@ -3997,18 +3925,6 @@
       "Nr projektu": "88/Exol/2023"
     },
     {
-      "Projekt": "ROKAmer B3200 - Zamiennik Toximul 8320",
-      "Nr projektu": "90/Exol/2023"
-    },
-    {
-      "Projekt": "EXOstab PE600 Zamiennik Polyglykol PR600",
-      "Nr projektu": "95/Exol/2023"
-    },
-    {
-      "Projekt": "Zamiennik Propetal 120",
-      "Nr projektu": "97/Exol/2023"
-    },
-    {
       "Projekt": "EXOdis PC418",
       "Nr projektu": "99/Exol/2023"
     },
@@ -4027,10 +3943,6 @@
     {
       "Projekt": "Poliester dla FLEX Faced (FFL) na Repoliol (wersja DP NV)",
       "Nr projektu": "34/KR/2023"
-    },
-    {
-      "Projekt": "ROKAnol LP120 -> Alkoksylat dla Baur Gaebel",
-      "Nr projektu": "107/Exol/2023"
     },
     {
       "Projekt": "Zamiennik Genapolu EP 0244",
@@ -4059,10 +3971,6 @@
     {
       "Projekt": "Dimer - opracowanie zamiennika",
       "Nr projektu": "117/Exol/2023"
-    },
-    {
-      "Projekt": "Odpieniacze dla firmy Skuma",
-      "Nr projektu": "118/Exol/2023"
     },
     {
       "Projekt": "Surfaktanty w formie proszku",
@@ -4369,10 +4277,6 @@
       "Nr projektu": "55/Exol/2024"
     },
     {
-      "Projekt": "ROKAnol IT10R",
-      "Nr projektu": "57/Exol/2024"
-    },
-    {
       "Projekt": "ROKAnol ID3R",
       "Nr projektu": "58/Exol/2024"
     },
@@ -4449,10 +4353,6 @@
       "Nr projektu": "20/KR/2024"
     },
     {
-      "Projekt": "EXOantifoam CPD47 - Nowy odpieniacz do PCE",
-      "Nr projektu": "77/Exol/2024"
-    },
-    {
       "Projekt": "ROKAnol L6",
       "Nr projektu": "78/Exol/2024"
     },
@@ -4501,10 +4401,6 @@
       "Nr projektu": "93/Exol/2024"
     },
     {
-      "Projekt": "Modyfikacja ROKAnolu RZ11P4 dla Nando",
-      "Nr projektu": "94/Exol/2024"
-    },
-    {
       "Projekt": "Produkty pod branżę ceramiczną",
       "Nr projektu": "96/Exol/2024"
     },
@@ -4531,10 +4427,6 @@
     {
       "Projekt": "Nowa technologia produkcji podchlorynu wapnia",
       "Nr projektu": "4/KC/2024"
-    },
-    {
-      "Projekt": "Kantor dla",
-      "Nr projektu": "99/Exol/2024"
     },
     {
       "Projekt": "ROKAnol PL7A",
@@ -4579,10 +4471,6 @@
     {
       "Projekt": "Rokanol L15W",
       "Nr projektu": "109/Exol/2024"
-    },
-    {
-      "Projekt": "Dobór surfaktantów do kwasów humusowych - nawóz",
-      "Nr projektu": "110/Exol/2024"
     },
     {
       "Projekt": "Rozszerzenie badań pod serie solubilizatorów - badania odporności",
@@ -4685,11 +4573,7 @@
       "Nr projektu": "135/Exol/2024"
     },
     {
-      "Projekt": "Chemax PEG-600/85",
-      "Nr projektu": "136/Exol/2024"
-    },
-    {
-      "Projekt": "Sulforokanol UD727 o wyższej substancji aktywnej",
+      "Projekt": "Sulforokanol UD770",
       "Nr projektu": "138/Exol/2024"
     },
     {
@@ -4873,10 +4757,6 @@
       "Nr projektu": "11/KR/2025"
     },
     {
-      "Projekt": "Wybielanie Rosulfan L/PH",
-      "Nr projektu": "9/Exol/2025"
-    },
-    {
       "Projekt": "Rozgałęziony poliol na bazie oleju rycynowego",
       "Nr projektu": "12/KR/2025"
     },
@@ -4931,10 +4811,6 @@
     {
       "Projekt": "Walloxen GA16250",
       "Nr projektu": "20/Exol/2025"
-    },
-    {
-      "Projekt": "Polikol 6000/15",
-      "Nr projektu": "23/Exol/2025"
     },
     {
       "Projekt": "E-PEG 6000/50",
@@ -5053,7 +4929,7 @@
       "Nr projektu": "8/Prodex/2025"
     },
     {
-      "Projekt": "Roteoru M Premium - na BDG",
+      "Projekt": "Roteor B Premium - na BDG",
       "Nr projektu": "45/Exol/2025"
     },
     {
@@ -5219,10 +5095,6 @@
     {
       "Projekt": "Nowy surowiec zamienny za alkohol C13-C15",
       "Nr projektu": "73/Exol/2025"
-    },
-    {
-      "Projekt": "ROKAnol D4",
-      "Nr projektu": "74/Exol/2025"
     },
     {
       "Projekt": "ROKAnol MT7E - modyfikacja właściwości zagęszczających",
@@ -5405,16 +5277,8 @@
       "Nr projektu": "25/KL/2025"
     },
     {
-      "Projekt": "Blendy dla Europachemica",
-      "Nr projektu": "102/Exol/2025"
-    },
-    {
       "Projekt": "Alkoksylowany sorbitol dla SCS",
       "Nr projektu": "103/Exol/2025"
-    },
-    {
-      "Projekt": "TEA roztwór w DEG",
-      "Nr projektu": "104/Exol/2025"
     },
     {
       "Projekt": "Zamiennik Disponilu LS 500",
@@ -5991,6 +5855,142 @@
     {
       "Projekt": "Roflam B7F w farbach i lakierach",
       "Nr projektu": "6/KF/2026"
+    },
+    {
+      "Projekt": "Roflam OA20 w farbach i lakierach",
+      "Nr projektu": "7/KF/2026"
+    },
+    {
+      "Projekt": "Roflam OR20 w farbach i lakierach",
+      "Nr projektu": "8/KF/2026"
+    },
+    {
+      "Projekt": "Roflam GW jako uniepalniacz do tkanin i włóknin",
+      "Nr projektu": "9/KF/2026"
+    },
+    {
+      "Projekt": "Roflam B4L w farbach i lakierach",
+      "Nr projektu": "10/KF/2026"
+    },
+    {
+      "Projekt": "Ethoxylated coco alkyl amines (20 – 25 EO)",
+      "Nr projektu": "60/Exol/2026"
+    },
+    {
+      "Projekt": "Modyfikacja ROKAnolu TMP5",
+      "Nr projektu": "61/Exol/2026"
+    },
+    {
+      "Projekt": "Dobór formulacji pod normę kolejnictwa EN HL 45545 (wymaganie R21)",
+      "Nr projektu": "11/KF/2026"
+    },
+    {
+      "Projekt": "EXOsoft PC30",
+      "Nr projektu": "62/Exol/2026"
+    },
+    {
+      "Projekt": "Rokanol C7W",
+      "Nr projektu": "63/Exol/2026"
+    },
+    {
+      "Projekt": "Glycereth-7 Caprylate/Caprate",
+      "Nr projektu": "64/Exol/2026"
+    },
+    {
+      "Projekt": "Testy aplikacyjne w wodorozcieńczalnych kolorantach",
+      "Nr projektu": "65/Exol/2026"
+    },
+    {
+      "Projekt": "Wytrzymałości wczesne betonów - optymalizacja Rofluidu HP2/4 oraz badania porównawcze",
+      "Nr projektu": "12/KF/2026"
+    },
+    {
+      "Projekt": "PCE do prefabrykacji - optymalizacja Rofluidu HP2 i HP4",
+      "Nr projektu": "13/KF/2026"
+    },
+    {
+      "Projekt": "Opracowanie kleju do gąbek o krótszym czasie otwartym",
+      "Nr projektu": "17/KR/2026"
+    },
+    {
+      "Projekt": "Formulacja Othello OD",
+      "Nr projektu": "66/Exol/2026"
+    },
+    {
+      "Projekt": "C12-14 & C18 ethoxylated with 3 moles for Stepan",
+      "Nr projektu": "67/Exol/2026"
+    },
+    {
+      "Projekt": "Modyfikacja EXOdisu PC950",
+      "Nr projektu": "68/Exol/2026"
+    },
+    {
+      "Projekt": "Neutralizacja odcieków",
+      "Nr projektu": "14/KF/2026"
+    },
+    {
+      "Projekt": "Neutralizacja międzyfazy z Roflexu 50",
+      "Nr projektu": "15/KF/2026"
+    },
+    {
+      "Projekt": "Broszura FOOD & BEVERAGE",
+      "Nr projektu": "69/Exol/2026"
+    },
+    {
+      "Projekt": "EP7018.01",
+      "Nr projektu": "18/KR/2026"
+    },
+    {
+      "Projekt": "Niskoetoksylowana Gilceryna",
+      "Nr projektu": "70/Exol/2026"
+    },
+    {
+      "Projekt": "Self-emulsifying esters",
+      "Nr projektu": "14/KL/2026"
+    },
+    {
+      "Projekt": "MPE550",
+      "Nr projektu": "19/KR/2026"
+    },
+    {
+      "Projekt": "Rokolub 20-D-220 (zamiennik Synalox 80D-145)",
+      "Nr projektu": "15/KL/2026"
+    },
+    {
+      "Projekt": "EXOstat S5 - antystatyk zewnętrzny",
+      "Nr projektu": "71/Exol/2026"
+    },
+    {
+      "Projekt": "EXOstat S40 - antystatyk zewnętrzny",
+      "Nr projektu": "72/Exol/2026"
+    },
+    {
+      "Projekt": "Rokolub 60-D-1000 na DMC",
+      "Nr projektu": "16/KL/2026"
+    },
+    {
+      "Projekt": "Rokolub HFC32 RTU",
+      "Nr projektu": "17/KL/2026"
+    },
+    {
+      "Projekt": "Rokolub HFC46 RTU",
+      "Nr projektu": "18/KL/2026"
+    },
+    {
+      "Projekt": "Rokolub HFC68 RTU",
+      "Nr projektu": "19/KL/2026"
+    },
+    {
+      "Projekt": "Rofluid T1 - kwalifikacja produktu do sprzedaży",
+      "Nr projektu": "16/KF/2026"
+    },
+    {
+      "Projekt": "Kwas akrylowy HSH - weryfikacja surowca do produkcji PCE",
+      "Nr projektu": "17/KF/2026"
+    },
+    {
+      "Projekt": "Fosforan trietylu HSH - weryfikacja surowca do produkcji uniepalniaczy oligomerycznych",
+      "Nr projektu": "18/KF/2026"
     },
     {
       "Projekt": "Nie dotyczy",
