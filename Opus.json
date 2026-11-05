@@ -1,115 +1,11 @@
 {
   "data": [
     {
-      "Projekt": "EXOstat K reklamacja",
-      "Nr projektu": "113/Exol/2020"
-    },
-    {
-      "Projekt": "Dobór zamiennika dla Hostapal BV",
-      "Nr projektu": "114/Exol/2020"
-    },
-    {
-      "Projekt": "20 molowy etoksylat oleju rycynowego",
-      "Nr projektu": "115/Exol/2020"
-    },
-    {
-      "Projekt": "system elastomerowy do węży",
-      "Nr projektu": "7/Prodex/2020"
-    },
-    {
-      "Projekt": "Klej do płyt SBR - Ekonomiczna wersja kleju z serii Active Play AS H",
-      "Nr projektu": "16/PU/2020"
-    },
-    {
-      "Projekt": "Opracowanie odpowiednika kleju Eko-SW z Polychem Systems",
-      "Nr projektu": "17/PU/2020"
-    },
-    {
-      "Projekt": "Modyfiakcja przez polyester AA Rokesteru 2402.01 dla Górstal",
-      "Nr projektu": "18/PU/2020"
-    },
-    {
-      "Projekt": "Rokester dla OCF Soudal- opracowanie, synteza poliolu",
-      "Nr projektu": "19/PU/2020"
-    },
-    {
-      "Projekt": "1911.0X dla IKO Restart",
-      "Nr projektu": "20/PU/2020"
-    },
-    {
-      "Projekt": "Zoptymalizowana wersja Rokester 2416- tj R2418.01 dla Izopanel",
-      "Nr projektu": "21/PU/2020"
-    },
-    {
-      "Projekt": "Powłoka jednoskładnikowa do mat SBR",
-      "Nr projektu": "22/PU/2020"
-    },
-    {
-      "Projekt": "EXOfos PD103LP_zamiennik XB1857",
-      "Nr projektu": "12/Lubs/2020"
-    },
-    {
-      "Projekt": "Zamiennik Autopoon 4012",
-      "Nr projektu": "116/Exol/2020"
-    },
-    {
-      "Projekt": "Dodatek wydłużający czas powrotu w piankach VE",
-      "Nr projektu": "13/KR/2020"
-    },
-    {
-      "Projekt": "Zamiennik Optavon ASV liquid",
-      "Nr projektu": "117/Exol/2020"
-    },
-    {
-      "Projekt": "Zamiennik Zetesal NWM",
-      "Nr projektu": "118/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAnol L9R",
-      "Nr projektu": "119/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAnol OK5",
-      "Nr projektu": "120/Exol/2020"
-    },
-    {
-      "Projekt": "Poliol wysokofunkcyjny do pianek HR na bazie startera aminowego",
-      "Nr projektu": "14/KR/2020"
-    },
-    {
-      "Projekt": "EXOpearl N",
-      "Nr projektu": "121/Exol/2020"
-    },
-    {
-      "Projekt": "Roksapian N, N płatki - wymiana nonylofenoli etoksylowanych",
-      "Nr projektu": "122/Exol/2020"
-    },
-    {
-      "Projekt": "Płyny do mycia naczyń - ECOLABEL",
-      "Nr projektu": "123/Exol/2020"
-    },
-    {
-      "Projekt": "PŁYNY DO MYCIA PODŁÓG - ECOLABEL",
-      "Nr projektu": "124/Exol/2020"
-    },
-    {
-      "Projekt": "Rokolub DE4010",
-      "Nr projektu": "13/Lubs/2020"
-    },
-    {
-      "Projekt": "STPE, STP and raw materials  - PolyU & PCC Rokita",
-      "Nr projektu": "15/KR/2020"
-    },
-    {
-      "Projekt": "ROKAmer 2000DS - Zamiennik Dowfax 63N10",
-      "Nr projektu": "125/Exol/2020"
-    },
-    {
       "Projekt": "Zamiennik Dowfax 63N30",
       "Nr projektu": "126/Exol/2020"
     },
     {
-      "Projekt": "Badania uzupełniajce w zakresie dioli LDB 18000D oraz LDB12000D",
+      "Projekt": "Badania uzupe�niajce w zakresie dioli LDB 18000D oraz LDB12000D",
       "Nr projektu": "16/KR/2020"
     },
     {
@@ -119,6 +15,10 @@
     {
       "Projekt": "EXOdis PC109",
       "Nr projektu": "128/Exol/2020"
+    },
+    {
+      "Projekt": "Rokolub AD 128",
+      "Nr projektu": "7/KF/2020"
     },
     {
       "Projekt": "ROKAcet KO400G i ROKAcet K10 w detergentach - broszura",
@@ -137,12 +37,8 @@
       "Nr projektu": "133/Exol/2020"
     },
     {
-      "Projekt": "Aplikacja estrów fosforowych TSP",
+      "Projekt": "Aplikacja estr�w fosforowych TSP",
       "Nr projektu": "134/Exol/2020"
-    },
-    {
-      "Projekt": "ROKAcet HR60",
-      "Nr projektu": "135/Exol/2020"
     },
     {
       "Projekt": "ROKAnol GT10W",
@@ -173,7 +69,7 @@
       "Nr projektu": "14/Lubs/2020"
     },
     {
-      "Projekt": "Preparaty myjące na bazie koncentratów związków powierzchniowo czynnych",
+      "Projekt": "Preparaty myj�ce na bazie koncentrat�w zwi�zk�w powierzchniowo czynnych",
       "Nr projektu": "143/Exol/2020"
     },
     {
@@ -213,7 +109,7 @@
       "Nr projektu": "149/Exol/2020"
     },
     {
-      "Projekt": "Próba uniepalnienia ROSULfanu LP",
+      "Projekt": "Pr�ba uniepalnienia ROSULfanu LP",
       "Nr projektu": "150/Exol/2020"
     },
     {
@@ -249,11 +145,11 @@
       "Nr projektu": "10/KF/2020"
     },
     {
-      "Projekt": "Wymiana ROKAfenolu w natłustkach",
+      "Projekt": "Wymiana ROKAfenolu w nat�ustkach",
       "Nr projektu": "156/Exol/2020"
     },
     {
-      "Projekt": "Pakiet emulgujący dla oleju silikonowego",
+      "Projekt": "Pakiet emulguj�cy dla oleju silikonowego",
       "Nr projektu": "157/Exol/2020"
     },
     {
@@ -329,7 +225,7 @@
       "Nr projektu": "172/Exol/2020"
     },
     {
-      "Projekt": "Produkty do Reckitt Benckiser: niskopienny + tańszy anionowo-niejonowy surfaktant",
+      "Projekt": "Produkty do Reckitt Benckiser: niskopienny + ta�szy anionowo-niejonowy surfaktant",
       "Nr projektu": "174/Exol/2020"
     },
     {
@@ -345,7 +241,7 @@
       "Nr projektu": "176/Exol/2020"
     },
     {
-      "Projekt": "Poliester niskie OH - Górstal",
+      "Projekt": "Poliester niskie OH - G�rstal",
       "Nr projektu": "24/PU/2020"
     },
     {
@@ -353,7 +249,7 @@
       "Nr projektu": "177/Exol/2020"
     },
     {
-      "Projekt": "Dyspergator do branży agro",
+      "Projekt": "Dyspergator do bran�y agro",
       "Nr projektu": "11/KF/2020"
     },
     {
@@ -365,7 +261,7 @@
       "Nr projektu": "178/Exol/2020"
     },
     {
-      "Projekt": "Rokester DP 1980 -  ekonomiczny , niskohydroksylowy,  niskolepkościowy polyester dla FFL",
+      "Projekt": "Rokester DP 1980 -  ekonomiczny , niskohydroksylowy,  niskolepko�ciowy polyester dla FFL",
       "Nr projektu": "25/PU/2020"
     },
     {
@@ -375,6 +271,10 @@
     {
       "Projekt": "SULFOROKAnol AES27",
       "Nr projektu": "180/Exol/2020"
+    },
+    {
+      "Projekt": "POCl3 high pure - 6N/7N",
+      "Nr projektu": "12/KF/2020"
     },
     {
       "Projekt": "Rokolub 50-B-68B",
@@ -389,7 +289,7 @@
       "Nr projektu": "183/Exol/2020"
     },
     {
-      "Projekt": "Odsprzedaż APG o łańcuchu C8-C10 pod własnym brandem",
+      "Projekt": "Odsprzeda� APG o �a�cuchu C8-C10 pod w�asnym brandem",
       "Nr projektu": "184/Exol/2020"
     },
     {
@@ -469,7 +369,7 @@
       "Nr projektu": "13/KF/2020"
     },
     {
-      "Projekt": "Chemfac PB-264 ze mniejszą zawartością fosoforu",
+      "Projekt": "Chemfac PB-264 ze mniejsz� zawarto�ci� fosoforu",
       "Nr projektu": "199/Exol/2020"
     },
     {
@@ -549,7 +449,7 @@
       "Nr projektu": "3/KR/2021"
     },
     {
-      "Projekt": "Testy emulgatorów do pian elastycznych",
+      "Projekt": "Testy emulgator�w do pian elastycznych",
       "Nr projektu": "16/Exol/2021"
     },
     {
@@ -561,7 +461,7 @@
       "Nr projektu": "1/KF/2021"
     },
     {
-      "Projekt": "Rostabil TDP „phenol free” optymalizacja",
+      "Projekt": "Rostabil TDP �phenol free� optymalizacja",
       "Nr projektu": "2/KF/2021"
     },
     {
@@ -589,7 +489,7 @@
       "Nr projektu": "23/Exol/2021"
     },
     {
-      "Projekt": "Aerożele (Aerogels) - Analiza zastosowania w pianach izolacyjnych (PIR/PUR)",
+      "Projekt": "Aero�ele (Aerogels) - Analiza zastosowania w pianach izolacyjnych (PIR/PUR)",
       "Nr projektu": "4/KR/2021"
     },
     {
@@ -613,7 +513,7 @@
       "Nr projektu": "27/Exol/2021"
     },
     {
-      "Projekt": "EXOfos PB-136- poprawa stabilności w niskiej temperaturze",
+      "Projekt": "EXOfos PB-136- poprawa stabilno�ci w niskiej temperaturze",
       "Nr projektu": "28/Exol/2021"
     },
     {
@@ -641,7 +541,7 @@
       "Nr projektu": "35/Exol/2021"
     },
     {
-      "Projekt": "ROKAnol T25 płatki dla L'Oreal",
+      "Projekt": "ROKAnol T25 p�atki dla L'Oreal",
       "Nr projektu": "36/Exol/2021"
     },
     {
@@ -661,7 +561,7 @@
       "Nr projektu": "43/Exol/2021"
     },
     {
-      "Projekt": "ROKAnol T25 płatki - niestabilne pH",
+      "Projekt": "ROKAnol T25 p�atki - niestabilne pH",
       "Nr projektu": "44/Exol/2021"
     },
     {
@@ -681,7 +581,7 @@
       "Nr projektu": "49/Exol/2021"
     },
     {
-      "Projekt": "Badania stabilności DOSS70GP",
+      "Projekt": "Badania stabilno�ci DOSS70GP",
       "Nr projektu": "50/Exol/2021"
     },
     {
@@ -689,7 +589,7 @@
       "Nr projektu": "6/KR/2021"
     },
     {
-      "Projekt": "Zamiennik środka gaśniczego Deteor ME 3%",
+      "Projekt": "Zamiennik �rodka ga�niczego Deteor ME 3%",
       "Nr projektu": "51/Exol/2021"
     },
     {
@@ -705,7 +605,7 @@
       "Nr projektu": "7/KR/2021"
     },
     {
-      "Projekt": "Opracowanie dodatku polieterowego obniżającego zużycie stabilizatora silikonowego w pianie OCF",
+      "Projekt": "Opracowanie dodatku polieterowego obni�aj�cego zu�ycie stabilizatora silikonowego w pianie OCF",
       "Nr projektu": "8/KR/2021"
     },
     {
@@ -717,7 +617,7 @@
       "Nr projektu": "1/PU/2021"
     },
     {
-      "Projekt": "EXOfos/Chemfac wdrożenie na homogenizatorze",
+      "Projekt": "EXOfos/Chemfac wdro�enie na homogenizatorze",
       "Nr projektu": "54/Exol/2021"
     },
     {
@@ -773,7 +673,7 @@
       "Nr projektu": "73/Exol/2021"
     },
     {
-      "Projekt": "ROKAnol LP2024W/95 P- oczyszczany z jonów",
+      "Projekt": "ROKAnol LP2024W/95 P- oczyszczany z jon�w",
       "Nr projektu": "75/Exol/2021"
     },
     {
@@ -789,7 +689,7 @@
       "Nr projektu": "78/Exol/2021"
     },
     {
-      "Projekt": "Aplikacja serii EXOfos PB w branży agro",
+      "Projekt": "Aplikacja serii EXOfos PB w bran�y agro",
       "Nr projektu": "79/Exol/2021"
     },
     {
@@ -821,15 +721,15 @@
       "Nr projektu": "87/Exol/2021"
     },
     {
-      "Projekt": "Katalizatory DMC - analiza katalizatorów rynkowych w procesie polimeryzacji koordynacyjnej",
+      "Projekt": "Katalizatory DMC - analiza katalizator�w rynkowych w procesie polimeryzacji koordynacyjnej",
       "Nr projektu": "10/KR/2021"
     },
     {
-      "Projekt": "Niskocząsteczkowy propoksylat gliceryny (3 molowy)",
+      "Projekt": "Niskocz�steczkowy propoksylat gliceryny (3 molowy)",
       "Nr projektu": "11/KR/2021"
     },
     {
-      "Projekt": "Alkoksylowany pentaerytrytol o liczbie hydroksylowej około 440 mgKOH/g",
+      "Projekt": "Alkoksylowany pentaerytrytol o liczbie hydroksylowej oko�o 440 mgKOH/g",
       "Nr projektu": "12/KR/2021"
     },
     {
@@ -953,7 +853,7 @@
       "Nr projektu": "15/KR/2021"
     },
     {
-      "Projekt": "ROKAmid MRZ11  - Półprodukt do EXOdis PC800",
+      "Projekt": "ROKAmid MRZ11  - P�produkt do EXOdis PC800",
       "Nr projektu": "122/Exol/2021"
     },
     {
@@ -977,7 +877,7 @@
       "Nr projektu": "6/PU/2021"
     },
     {
-      "Projekt": "PET poliester with f=2.6 dla P3 Włochy",
+      "Projekt": "PET poliester with f=2.6 dla P3 W�ochy",
       "Nr projektu": "7/PU/2021"
     },
     {
@@ -1017,19 +917,19 @@
       "Nr projektu": "139/Exol/2021"
     },
     {
-      "Projekt": "Zastosowanie odpadów piany sztywnej do wytwarzania polioli do apliakcji piany termoizolacyjnej PIR",
+      "Projekt": "Zastosowanie odpad�w piany sztywnej do wytwarzania polioli do apliakcji piany termoizolacyjnej PIR",
       "Nr projektu": "9/PU/2021"
     },
     {
-      "Projekt": "Dodatek upłynniający do suchych mieszanek cementowych",
+      "Projekt": "Dodatek up�ynniaj�cy do suchych mieszanek cementowych",
       "Nr projektu": "5/KF/2021"
     },
     {
-      "Projekt": "Dodatek kompleksowy do upłynniania gipsu",
+      "Projekt": "Dodatek kompleksowy do up�ynniania gipsu",
       "Nr projektu": "6/KF/2021"
     },
     {
-      "Projekt": "PCE bazujący na HPEG 2400",
+      "Projekt": "PCE bazuj�cy na HPEG 2400",
       "Nr projektu": "8/KF/2021"
     },
     {
@@ -1069,7 +969,7 @@
       "Nr projektu": "3/Prodex/2022"
     },
     {
-      "Projekt": "Ekoprodur BF5040 na nowym czynniku spieniającym HFO",
+      "Projekt": "Ekoprodur BF5040 na nowym czynniku spieniaj�cym HFO",
       "Nr projektu": "5/Prodex/2022"
     },
     {
@@ -1077,7 +977,7 @@
       "Nr projektu": "4/Exol/2022"
     },
     {
-      "Projekt": "System morskie - Aktualizacja produktów tj. Ekoprodur 3530B2",
+      "Projekt": "System morskie - Aktualizacja produkt�w tj. Ekoprodur 3530B2",
       "Nr projektu": "7/Prodex/2022"
     },
     {
@@ -1093,11 +993,7 @@
       "Nr projektu": "5/Exol/2022"
     },
     {
-      "Projekt": "Zamiennik Lutensol M5",
-      "Nr projektu": "6/Exol/2022"
-    },
-    {
-      "Projekt": "ROKAmin SR25/45 Etoksylowana amina łojowa + 25EO, 45% aktywnej",
+      "Projekt": "ROKAmin SR25/45 Etoksylowana amina �ojowa + 25EO, 45% aktywnej",
       "Nr projektu": "7/Exol/2022"
     },
     {
@@ -1113,16 +1009,12 @@
       "Nr projektu": "9/Exol/2022"
     },
     {
-      "Projekt": "Synteza APG o łańcuchu C8-C10",
+      "Projekt": "Synteza APG o �a�cuchu C8-C10",
       "Nr projektu": "10/Exol/2022"
     },
     {
       "Projekt": "Rokolub AD EXP_310M",
       "Nr projektu": "1/KF/2022"
-    },
-    {
-      "Projekt": "Rokanol TMP7R modyfikacja pod Alfa Smart Agro",
-      "Nr projektu": "13/Exol/2022"
     },
     {
       "Projekt": "ROKAnol LP3",
@@ -1141,15 +1033,15 @@
       "Nr projektu": "16/Exol/2022"
     },
     {
-      "Projekt": "Zastosowanie gliceryn niższej czystości",
+      "Projekt": "Zastosowanie gliceryn ni�szej czysto�ci",
       "Nr projektu": "4/KR/2022"
     },
     {
-      "Projekt": "Poliester do apliakcji piany sztywnej, wolny od związków nonylfenolu-Rokester DP NV 2416.X",
+      "Projekt": "Poliester do apliakcji piany sztywnej, wolny od zwi�zk�w nonylfenolu-Rokester DP NV 2416.X",
       "Nr projektu": "3/PU/2022"
     },
     {
-      "Projekt": "Wysokofunkcyjny poliester PET z dodatkami emulsyfikującymi-  Rokester DP NV serii 26XX",
+      "Projekt": "Wysokofunkcyjny poliester PET z dodatkami emulsyfikuj�cymi-  Rokester DP NV serii 26XX",
       "Nr projektu": "4/PU/2022"
     },
     {
@@ -1157,7 +1049,7 @@
       "Nr projektu": "5/PU/2022"
     },
     {
-      "Projekt": "Hybrydowy poliester dla nisko temperaturowej aplikacji w panelach warstwowych z okładziną drewanianą",
+      "Projekt": "Hybrydowy poliester dla nisko temperaturowej aplikacji w panelach warstwowych z ok�adzin� drewanian�",
       "Nr projektu": "6/PU/2022"
     },
     {
@@ -1165,20 +1057,24 @@
       "Nr projektu": "20/Exol/2022"
     },
     {
-      "Projekt": "Oleje do kompersorów",
+      "Projekt": "Oleje do kompersor�w",
       "Nr projektu": "5/KR/2022"
     },
     {
-      "Projekt": "Oleje i płyny hydrauliczne HFC, HFDU, HFDR",
+      "Projekt": "Oleje i p�yny hydrauliczne HFC, HFDU, HFDR",
       "Nr projektu": "6/KR/2022"
     },
     {
-      "Projekt": "Formulacje do przekladni przemysłowych - GEAR oils",
+      "Projekt": "Formulacje do przekladni przemys�owych - GEAR oils",
       "Nr projektu": "7/KR/2022"
     },
     {
       "Projekt": "Opracowanie technologii MPEG 350",
       "Nr projektu": "22/Exol/2022"
+    },
+    {
+      "Projekt": "SULFOROKAnol N370",
+      "Nr projektu": "24/Exol/2022"
     },
     {
       "Projekt": "Recycling of foam - flex",
@@ -1201,7 +1097,7 @@
       "Nr projektu": "29/Exol/2022"
     },
     {
-      "Projekt": "Potanienie płynu do naczyń - Donauchem",
+      "Projekt": "Potanienie p�ynu do naczy� - Donauchem",
       "Nr projektu": "30/Exol/2022"
     },
     {
@@ -1213,6 +1109,10 @@
       "Nr projektu": "5/Lubs/2022"
     },
     {
+      "Projekt": "Betainy - optymalizacja koszt�w - modyfikacja surowcowa",
+      "Nr projektu": "33/Exol/2022"
+    },
+    {
       "Projekt": "ROKAmer G700 - kopolimer blokowy dla BECE",
       "Nr projektu": "35/Exol/2022"
     },
@@ -1221,7 +1121,7 @@
       "Nr projektu": "36/Exol/2022"
     },
     {
-      "Projekt": "Betainy - optymalizacja zawartości substancji aktywnej",
+      "Projekt": "Betainy - optymalizacja zawarto�ci substancji aktywnej",
       "Nr projektu": "37/Exol/2022"
     },
     {
@@ -1253,7 +1153,7 @@
       "Nr projektu": "6/Lubs/2022"
     },
     {
-      "Projekt": "PET poliester dla hybrydy fizycznej dla VISCO na bazie surowców z recyklingu",
+      "Projekt": "PET poliester dla hybrydy fizycznej dla VISCO na bazie surowc�w z recyklingu",
       "Nr projektu": "8/PU/2022"
     },
     {
@@ -1261,15 +1161,15 @@
       "Nr projektu": "4/KF/2022"
     },
     {
-      "Projekt": "Opracowanie i wdrożenie receptury systemu Ekoprodur S10-HP",
+      "Projekt": "Opracowanie i wdro�enie receptury systemu Ekoprodur S10-HP",
       "Nr projektu": "8/Prodex/2022"
     },
     {
-      "Projekt": "Opracowanie i wdrożenie systemu S11E-MAX",
+      "Projekt": "Opracowanie i wdro�enie systemu S11E-MAX",
       "Nr projektu": "9/Prodex/2022"
     },
     {
-      "Projekt": "System do podkładów pod bojlery",
+      "Projekt": "System do podk�ad�w pod bojlery",
       "Nr projektu": "13/Prodex/2022"
     },
     {
@@ -1281,7 +1181,7 @@
       "Nr projektu": "7/Lubs/2022"
     },
     {
-      "Projekt": "ROKAnol IT9S w płynie do płukania tkanin",
+      "Projekt": "ROKAnol IT9S w p�ynie do p�ukania tkanin",
       "Nr projektu": "46/Exol/2022"
     },
     {
@@ -1309,7 +1209,7 @@
       "Nr projektu": "10/Lubs/2022"
     },
     {
-      "Projekt": "sól potasowa NSF - Zamiennik Disperdente 254",
+      "Projekt": "s�l potasowa NSF - Zamiennik Disperdente 254",
       "Nr projektu": "7/KF/2022"
     },
     {
@@ -1317,7 +1217,11 @@
       "Nr projektu": "50/Exol/2022"
     },
     {
-      "Projekt": "Środek antyadhezyjny",
+      "Projekt": "Rokolub 50-B-680",
+      "Nr projektu": "14/KR/2022"
+    },
+    {
+      "Projekt": "�rodek antyadhezyjny",
       "Nr projektu": "8/KF/2022"
     },
     {
@@ -1333,7 +1237,7 @@
       "Nr projektu": "15/KR/2022"
     },
     {
-      "Projekt": "Broszura EXOfos series - uzupełnienie",
+      "Projekt": "Broszura EXOfos series - uzupe�nienie",
       "Nr projektu": "52/Exol/2022"
     },
     {
@@ -1349,19 +1253,19 @@
       "Nr projektu": "56/Exol/2022"
     },
     {
-      "Projekt": "Niskopienny środek do mycia koszy przemysłowych",
+      "Projekt": "Niskopienny �rodek do mycia koszy przemys�owych",
       "Nr projektu": "57/Exol/2022"
     },
     {
-      "Projekt": "Środek do mycia karoserii",
+      "Projekt": "�rodek do mycia karoserii",
       "Nr projektu": "58/Exol/2022"
     },
     {
-      "Projekt": "Myjące formulacje kosmetyczne w formie Jelly",
+      "Projekt": "Myj�ce formulacje kosmetyczne w formie Jelly",
       "Nr projektu": "59/Exol/2022"
     },
     {
-      "Projekt": "Promowanie nowych surowców w myjących formach kosmetycznych- Targi HPCI",
+      "Projekt": "Promowanie nowych surowc�w w myj�cych formach kosmetycznych- Targi HPCI",
       "Nr projektu": "60/Exol/2022"
     },
     {
@@ -1369,7 +1273,7 @@
       "Nr projektu": "61/Exol/2022"
     },
     {
-      "Projekt": "Kwasy humusowe - poprawa stabilności",
+      "Projekt": "Kwasy humusowe - poprawa stabilno�ci",
       "Nr projektu": "62/Exol/2022"
     },
     {
@@ -1409,7 +1313,7 @@
       "Nr projektu": "76/Exol/2022"
     },
     {
-      "Projekt": "Niskotemperaturowy PIR dla paneli metoda ciągła- Gór-Stal",
+      "Projekt": "Niskotemperaturowy PIR dla paneli metoda ci�g�a- G�r-Stal",
       "Nr projektu": "11/PU/2022"
     },
     {
@@ -1433,7 +1337,7 @@
       "Nr projektu": "9/KF/2022"
     },
     {
-      "Projekt": "Rofluid CA -PS upłynniacz do gipsu",
+      "Projekt": "Rofluid CA -PS up�ynniacz do gipsu",
       "Nr projektu": "10/KF/2022"
     },
     {
@@ -1449,7 +1353,7 @@
       "Nr projektu": "20/KR/2022"
     },
     {
-      "Projekt": "Rokanol 010 (PF) - weryfikacja zgodności",
+      "Projekt": "Rokanol 010 (PF) - weryfikacja zgodno�ci",
       "Nr projektu": "83/Exol/2022"
     },
     {
@@ -1465,7 +1369,7 @@
       "Nr projektu": "88/Exol/2022"
     },
     {
-      "Projekt": "Formulacje czyszczące I&I - kuchenki i piekarniki w branży restauracyjnej.",
+      "Projekt": "Formulacje czyszcz�ce I&I - kuchenki i piekarniki w bran�y restauracyjnej.",
       "Nr projektu": "90/Exol/2022"
     },
     {
@@ -1473,7 +1377,7 @@
       "Nr projektu": "15/PU/2022"
     },
     {
-      "Projekt": "primer do płyt wasrtwowych",
+      "Projekt": "primer do p�yt wasrtwowych",
       "Nr projektu": "16/PU/2022"
     },
     {
@@ -1493,7 +1397,7 @@
       "Nr projektu": "96/Exol/2022"
     },
     {
-      "Projekt": "Musy i śmietanki - nowe formy kosmetyczne",
+      "Projekt": "Musy i �mietanki - nowe formy kosmetyczne",
       "Nr projektu": "97/Exol/2022"
     },
     {
@@ -1505,7 +1409,7 @@
       "Nr projektu": "100/Exol/2022"
     },
     {
-      "Projekt": "Środki do czyszczenia puszek metalowych",
+      "Projekt": "�rodki do czyszczenia puszek metalowych",
       "Nr projektu": "101/Exol/2022"
     },
     {
@@ -1513,7 +1417,11 @@
       "Nr projektu": "105/Exol/2022"
     },
     {
-      "Projekt": "Dobór dyspergatora/ kompatybilizatora do nawozu cynkowego",
+      "Projekt": "Sulforokanol L370/1 jako zamiennik STEOL CS 370-HA",
+      "Nr projektu": "106/Exol/2022"
+    },
+    {
+      "Projekt": "Dob�r dyspergatora/ kompatybilizatora do nawozu cynkowego",
       "Nr projektu": "107/Exol/2022"
     },
     {
@@ -1521,15 +1429,15 @@
       "Nr projektu": "108/Exol/2022"
     },
     {
-      "Projekt": "Klej do Wełny - Pruszyński",
+      "Projekt": "Klej do We�ny - Pruszy�ski",
       "Nr projektu": "17/PU/2022"
     },
     {
-      "Projekt": "Klej do Wełny- Gór-Stal",
+      "Projekt": "Klej do We�ny- G�r-Stal",
       "Nr projektu": "18/PU/2022"
     },
     {
-      "Projekt": "Klej do Wełny - Izopanel",
+      "Projekt": "Klej do We�ny - Izopanel",
       "Nr projektu": "19/PU/2022"
     },
     {
@@ -1581,7 +1489,7 @@
       "Nr projektu": "9/Exol/2023"
     },
     {
-      "Projekt": "Kwasowość/ alkaliczność w środowisku różnych neutralizatorów",
+      "Projekt": "Kwasowo��/ alkaliczno�� w �rodowisku r�nych neutralizator�w",
       "Nr projektu": "10/Exol/2023"
     },
     {
@@ -1601,7 +1509,7 @@
       "Nr projektu": "15/Exol/2023"
     },
     {
-      "Projekt": "Primer do płyt PIR",
+      "Projekt": "Primer do p�yt PIR",
       "Nr projektu": "6/KR/2023"
     },
     {
@@ -1609,7 +1517,11 @@
       "Nr projektu": "1/Lubs/2023"
     },
     {
-      "Projekt": "Optymalizacja właściwości antypiennych lubrykantów",
+      "Projekt": "ROKAnol L6W MB",
+      "Nr projektu": "17/Exol/2023"
+    },
+    {
+      "Projekt": "Optymalizacja w�a�ciwo�ci antypiennych lubrykant�w",
       "Nr projektu": "2/Lubs/2023"
     },
     {
@@ -1633,7 +1545,7 @@
       "Nr projektu": "24/Exol/2023"
     },
     {
-      "Projekt": "Hybrydowy poliester do paneli warstowych z okładziną drewnianą.",
+      "Projekt": "Hybrydowy poliester do paneli warstowych z ok�adzin� drewnian�.",
       "Nr projektu": "9/KR/2023"
     },
     {
@@ -1645,7 +1557,7 @@
       "Nr projektu": "11/KR/2023"
     },
     {
-      "Projekt": "Active Play AS H 8013_2 (wersja o niższej lepkości",
+      "Projekt": "Active Play AS H 8013_2 (wersja o ni�szej lepko�ci",
       "Nr projektu": "12/KR/2023"
     },
     {
@@ -1653,7 +1565,7 @@
       "Nr projektu": "13/KR/2023"
     },
     {
-      "Projekt": "Poliester PET/AGS/bio/odpadowy glikol - dla celów ekonomicznego surowca do natrysków",
+      "Projekt": "Poliester PET/AGS/bio/odpadowy glikol - dla cel�w ekonomicznego surowca do natrysk�w",
       "Nr projektu": "14/KR/2023"
     },
     {
@@ -1673,7 +1585,7 @@
       "Nr projektu": "29/Exol/2023"
     },
     {
-      "Projekt": "Promowanie surowców spółki PCC Exol w formulacjach Personal Care",
+      "Projekt": "Promowanie surowc�w sp�ki PCC Exol w formulacjach Personal Care",
       "Nr projektu": "32/Exol/2023"
     },
     {
@@ -1685,7 +1597,7 @@
       "Nr projektu": "1/KC/2023"
     },
     {
-      "Projekt": "Potanienie produktów Rebond",
+      "Projekt": "Potanienie produkt�w Rebond",
       "Nr projektu": "16/KR/2023"
     },
     {
@@ -1693,7 +1605,7 @@
       "Nr projektu": "36/Exol/2023"
     },
     {
-      "Projekt": "Formułowany poliester do RFL z dwoma uniepalniaczami",
+      "Projekt": "Formu�owany poliester do RFL z dwoma uniepalniaczami",
       "Nr projektu": "17/KR/2023"
     },
     {
@@ -1705,7 +1617,7 @@
       "Nr projektu": "18/KR/2023"
     },
     {
-      "Projekt": "Polypav C18 - kolektor do flotacji na Ukrainę",
+      "Projekt": "Polypav C18 - kolektor do flotacji na Ukrain�",
       "Nr projektu": "38/Exol/2023"
     },
     {
@@ -1773,10 +1685,6 @@
       "Nr projektu": "74/Exol/2023"
     },
     {
-      "Projekt": "ROKAnol NL8W/95",
-      "Nr projektu": "76/Exol/2023"
-    },
-    {
       "Projekt": "Rokolub PO-D-460",
       "Nr projektu": "7/Lubs/2023"
     },
@@ -1809,8 +1717,16 @@
       "Nr projektu": "26/KR/2023"
     },
     {
+      "Projekt": "Zamiennik dla Rewosoft TE 19",
+      "Nr projektu": "81/Exol/2023"
+    },
+    {
       "Projekt": "Allyl random polyether",
       "Nr projektu": "82/Exol/2023"
+    },
+    {
+      "Projekt": "Sulforokanol M225/1 pH, zamiennik Texapon K14S25W",
+      "Nr projektu": "84/Exol/2023"
     },
     {
       "Projekt": "Bardziej elastyczna wersja Active Play AS H 8024",
@@ -1829,7 +1745,7 @@
       "Nr projektu": "90/Exol/2023"
     },
     {
-      "Projekt": "Dobór inhibitora korozji do formulacji czyszczącej",
+      "Projekt": "Dob�r inhibitora korozji do formulacji czyszcz�cej",
       "Nr projektu": "91/Exol/2023"
     },
     {
@@ -1837,11 +1753,11 @@
       "Nr projektu": "92/Exol/2023"
     },
     {
-      "Projekt": "Alkaliczny środek czyszczący dla Mondi",
+      "Projekt": "Alkaliczny �rodek czyszcz�cy dla Mondi",
       "Nr projektu": "93/Exol/2023"
     },
     {
-      "Projekt": "Kwaśny środek czyszczący dla Mondi",
+      "Projekt": "Kwa�ny �rodek czyszcz�cy dla Mondi",
       "Nr projektu": "94/Exol/2023"
     },
     {
@@ -1865,7 +1781,7 @@
       "Nr projektu": "30/KR/2023"
     },
     {
-      "Projekt": "Dobór inhibitora korozji do formulacji czyszczącej śruby",
+      "Projekt": "Dob�r inhibitora korozji do formulacji czyszcz�cej �ruby",
       "Nr projektu": "102/Exol/2023"
     },
     {
@@ -1873,15 +1789,15 @@
       "Nr projektu": "103/Exol/2023"
     },
     {
-      "Projekt": "Nowa wersja Active Play AS N RED o mniejszej lepkości",
+      "Projekt": "Nowa wersja Active Play AS N RED o mniejszej lepko�ci",
       "Nr projektu": "31/KR/2023"
     },
     {
-      "Projekt": "Poliester wysokofunkcyjny do natrysków PET (rozpuszczony) f=2,7 (Dla PUR)",
+      "Projekt": "Poliester wysokofunkcyjny do natrysk�w PET (rozpuszczony) f=2,7 (Dla PUR)",
       "Nr projektu": "32/KR/2023"
     },
     {
-      "Projekt": "Rokapury (Cukrowy/Sorbitol + poliester) dla Blokówki PUR",
+      "Projekt": "Rokapury (Cukrowy/Sorbitol + poliester) dla Blok�wki PUR",
       "Nr projektu": "33/KR/2023"
     },
     {
@@ -1889,11 +1805,11 @@
       "Nr projektu": "106/Exol/2023"
     },
     {
-      "Projekt": "Nowa wersja Active Play AS C II GREEN o mniejszej lepkości",
+      "Projekt": "Nowa wersja Active Play AS C II GREEN o mniejszej lepko�ci",
       "Nr projektu": "35/KR/2023"
     },
     {
-      "Projekt": "Produkt Rebond o zmiejszonej reaktywności  (wersja letnia)",
+      "Projekt": "Produkt Rebond o zmiejszonej reaktywno�ci  (wersja letnia)",
       "Nr projektu": "36/KR/2023"
     },
     {
@@ -1901,7 +1817,7 @@
       "Nr projektu": "107/Exol/2023"
     },
     {
-      "Projekt": "Nowa wersja Active Play AS H 8008 o zmniejszonych właściwościach pieniących.",
+      "Projekt": "Nowa wersja Active Play AS H 8008 o zmniejszonych w�a�ciwo�ciach pieni�cych.",
       "Nr projektu": "37/KR/2023"
     },
     {
@@ -1957,7 +1873,7 @@
       "Nr projektu": "41/KR/2023"
     },
     {
-      "Projekt": "Próbka z Munzing - zamiennik, analiza",
+      "Projekt": "Pr�bka z Munzing - zamiennik, analiza",
       "Nr projektu": "124/Exol/2023"
     },
     {
@@ -1965,7 +1881,7 @@
       "Nr projektu": "127/Exol/2023"
     },
     {
-      "Projekt": "ROSULfan A bez konserwantów",
+      "Projekt": "ROSULfan A bez konserwant�w",
       "Nr projektu": "128/Exol/2023"
     },
     {
@@ -1985,11 +1901,11 @@
       "Nr projektu": "42/KR/2023"
     },
     {
-      "Projekt": "Analiza próbki Metolat 200",
+      "Projekt": "Analiza pr�bki Metolat 200",
       "Nr projektu": "136/Exol/2023"
     },
     {
-      "Projekt": "Dobór odpieniacza z oferty PCC EXOL",
+      "Projekt": "Dob�r odpieniacza z oferty PCC EXOL",
       "Nr projektu": "138/Exol/2023"
     },
     {
@@ -1997,15 +1913,15 @@
       "Nr projektu": "43/KR/2023"
     },
     {
-      "Projekt": "Klej czerwony do gumy oparty na paście pigmentowej - modyfikacja Active Play AS N RED",
+      "Projekt": "Klej czerwony do gumy oparty na pa�cie pigmentowej - modyfikacja Active Play AS N RED",
       "Nr projektu": "45/KR/2023"
     },
     {
-      "Projekt": "Primer do płyt warstwowych - KR",
+      "Projekt": "Primer do p�yt warstwowych - KR",
       "Nr projektu": "46/KR/2023"
     },
     {
-      "Projekt": "Rokester do OCF oparty o surowce pochodzenia naturalnego lub na recyclingu surowców - KR",
+      "Projekt": "Rokester do OCF oparty o surowce pochodzenia naturalnego lub na recyclingu surowc�w - KR",
       "Nr projektu": "48/KR/2023"
     },
     {
@@ -2017,11 +1933,11 @@
       "Nr projektu": "3/Exol/2024"
     },
     {
-      "Projekt": "Hybrydowy poliester PET do paneli z okładziną drewnianą",
+      "Projekt": "Hybrydowy poliester PET do paneli z ok�adzin� drewnian�",
       "Nr projektu": "2/KR/2024"
     },
     {
-      "Projekt": "Formułowany poliester bez nonylofenolu i uniepalniaczy halogenowych.",
+      "Projekt": "Formu�owany poliester bez nonylofenolu i uniepalniaczy halogenowych.",
       "Nr projektu": "3/KR/2024"
     },
     {
@@ -2029,11 +1945,11 @@
       "Nr projektu": "4/KR/2024"
     },
     {
-      "Projekt": "Rokopol do OCF zawierający w swoim składzie tlenek etylenu",
+      "Projekt": "Rokopol do OCF zawieraj�cy w swoim sk�adzie tlenek etylenu",
       "Nr projektu": "5/KR/2024"
     },
     {
-      "Projekt": "Nowy CAS - izolacja natryskowa otwarto-komórkowa w klasie E dedykowano do klientów Crossin",
+      "Projekt": "Nowy CAS - izolacja natryskowa otwarto-kom�rkowa w klasie E dedykowano do klient�w Crossin",
       "Nr projektu": "3/Prodex/2024"
     },
     {
@@ -2041,7 +1957,7 @@
       "Nr projektu": "4/Prodex/2024"
     },
     {
-      "Projekt": "Rozszerzenie oferty systemów pian blokowych dla klienta K-Flex",
+      "Projekt": "Rozszerzenie oferty system�w pian blokowych dla klienta K-Flex",
       "Nr projektu": "6/Prodex/2024"
     },
     {
@@ -2133,7 +2049,7 @@
       "Nr projektu": "38/Exol/2024"
     },
     {
-      "Projekt": "Poliole do prepolimerów OCF low free MDI dla Lanxess",
+      "Projekt": "Poliole do prepolimer�w OCF low free MDI dla Lanxess",
       "Nr projektu": "11/KR/2024"
     },
     {
@@ -2141,7 +2057,7 @@
       "Nr projektu": "43/Exol/2024"
     },
     {
-      "Projekt": "Polieterowy dodatek do pian PIR poszerzający okno przetwórcze",
+      "Projekt": "Polieterowy dodatek do pian PIR poszerzaj�cy okno przetw�rcze",
       "Nr projektu": "12/KR/2024"
     },
     {
@@ -2149,7 +2065,7 @@
       "Nr projektu": "45/Exol/2024"
     },
     {
-      "Projekt": "Środków odpieniających dla Superplastyfikatorów od Atlas",
+      "Projekt": "�rodk�w odpieniaj�cych dla Superplastyfikator�w od Atlas",
       "Nr projektu": "46/Exol/2024"
     },
     {
@@ -2161,19 +2077,23 @@
       "Nr projektu": "48/Exol/2024"
     },
     {
+      "Projekt": "ROSULFAN C15/PH",
+      "Nr projektu": "49/Exol/2024"
+    },
+    {
       "Projekt": "EXOdis PC418M",
       "Nr projektu": "50/Exol/2024"
     },
     {
-      "Projekt": "Nowa wersja AS N RED i AS N GREEN o lepszej odporności na promieniowanie UV.",
+      "Projekt": "Nowa wersja AS N RED i AS N GREEN o lepszej odporno�ci na promieniowanie UV.",
       "Nr projektu": "14/KR/2024"
     },
     {
-      "Projekt": "Rokapur PR2K 97- WIĘKSZA ELASTYCZNOSC",
+      "Projekt": "Rokapur PR2K 97- WI�KSZA ELASTYCZNOSC",
       "Nr projektu": "15/KR/2024"
     },
     {
-      "Projekt": "Nowa wersja AS C II RED, AS C II GREEN i AS C II GREY o lepszej odporności na promieniowanie UV.",
+      "Projekt": "Nowa wersja AS C II RED, AS C II GREEN i AS C II GREY o lepszej odporno�ci na promieniowanie UV.",
       "Nr projektu": "16/KR/2024"
     },
     {
@@ -2193,7 +2113,7 @@
       "Nr projektu": "62/Exol/2024"
     },
     {
-      "Projekt": "3M Francja - poliol DMC MW6000 g/mol EO15-20wt% by DMC dla klejów",
+      "Projekt": "3M Francja - poliol DMC MW6000 g/mol EO15-20wt% by DMC dla klej�w",
       "Nr projektu": "18/KR/2024"
     },
     {
@@ -2201,15 +2121,15 @@
       "Nr projektu": "70/Exol/2024"
     },
     {
-      "Projekt": "Produkt 2K - system (klej) stosowany w produkcji filtrów",
+      "Projekt": "Produkt 2K - system (klej) stosowany w produkcji filtr�w",
       "Nr projektu": "19/KR/2024"
     },
     {
-      "Projekt": "Obniżenie zawartości 1,4-dioksanu w estrach fosforowych.",
+      "Projekt": "Obni�enie zawarto�ci 1,4-dioksanu w estrach fosforowych.",
       "Nr projektu": "75/Exol/2024"
     },
     {
-      "Projekt": "Wymiana fluorosurfaktantów w koncentratach pianotwórczych",
+      "Projekt": "Wymiana fluorosurfaktant�w w koncentratach pianotw�rczych",
       "Nr projektu": "76/Exol/2024"
     },
     {
@@ -2217,15 +2137,19 @@
       "Nr projektu": "77/Exol/2024"
     },
     {
-      "Projekt": "SULFOROKAnol IT330 - wytrącanie kryształków",
+      "Projekt": "SULFOROKAnol IT330 - wytr�canie kryszta�k�w",
       "Nr projektu": "79/Exol/2024"
     },
     {
-      "Projekt": "Poliole o wysokiej zawartości EO na starterze w technologii kwasowej",
+      "Projekt": "Poliole o wysokiej zawarto�ci EO na starterze w technologii kwasowej",
       "Nr projektu": "21/KR/2024"
     },
     {
-      "Projekt": "Poliester tworzący mikroemulsję z pentanem",
+      "Projekt": "ROKAcet R11R",
+      "Nr projektu": "80/Exol/2024"
+    },
+    {
+      "Projekt": "Poliester tworz�cy mikroemulsj� z pentanem",
       "Nr projektu": "22/KR/2024"
     },
     {
@@ -2237,7 +2161,7 @@
       "Nr projektu": "86/Exol/2024"
     },
     {
-      "Projekt": "Elastomery, twardość Shore'A ok. 80",
+      "Projekt": "Elastomery, twardo�� Shore'A ok. 80",
       "Nr projektu": "24/KR/2024"
     },
     {
@@ -2245,11 +2169,11 @@
       "Nr projektu": "88/Exol/2024"
     },
     {
-      "Projekt": "Polikol 6000PF płatki",
+      "Projekt": "Polikol 6000PF p�atki",
       "Nr projektu": "89/Exol/2024"
     },
     {
-      "Projekt": "Klej 2K do łączenia granulatu gumowego",
+      "Projekt": "Klej 2K do ��czenia granulatu gumowego",
       "Nr projektu": "25/KR/2024"
     },
     {
@@ -2269,7 +2193,7 @@
       "Nr projektu": "95/Exol/2024"
     },
     {
-      "Projekt": "Produkty pod branżę ceramiczną",
+      "Projekt": "Produkty pod bran�� ceramiczn�",
       "Nr projektu": "96/Exol/2024"
     },
     {
@@ -2293,19 +2217,19 @@
       "Nr projektu": "102/Exol/2024"
     },
     {
-      "Projekt": "Klej do wykładzin - branża automotive",
+      "Projekt": "Klej do wyk�adzin - bran�a automotive",
       "Nr projektu": "27/KR/2024"
     },
     {
-      "Projekt": "Próbki referencyjne - kompleks lubrykantów",
+      "Projekt": "Pr�bki referencyjne - kompleks lubrykant�w",
       "Nr projektu": "3/Lubs/2024"
     },
     {
-      "Projekt": "Dobór surfaktantów do kwasów humusowych - nawóz",
+      "Projekt": "Dob�r surfaktant�w do kwas�w humusowych - naw�z",
       "Nr projektu": "110/Exol/2024"
     },
     {
-      "Projekt": "Rozszerzenie badań pod serie solubilizatorów - badania odporności",
+      "Projekt": "Rozszerzenie bada� pod serie solubilizator�w - badania odporno�ci",
       "Nr projektu": "111/Exol/2024"
     },
     {
@@ -2321,7 +2245,7 @@
       "Nr projektu": "30/KR/2024"
     },
     {
-      "Projekt": "Środek czyszczący do tuszy drukarskich",
+      "Projekt": "�rodek czyszcz�cy do tuszy drukarskich",
       "Nr projektu": "122/Exol/2024"
     },
     {
@@ -2341,7 +2265,7 @@
       "Nr projektu": "126/Exol/2024"
     },
     {
-      "Projekt": "Badanie próbek referencyjnych SLESu",
+      "Projekt": "Badanie pr�bek referencyjnych SLESu",
       "Nr projektu": "127/Exol/2024"
     },
     {
@@ -2369,7 +2293,7 @@
       "Nr projektu": "36/KR/2024"
     },
     {
-      "Projekt": "Opracowanie produktu do czyszczenia filtrów DPF",
+      "Projekt": "Opracowanie produktu do czyszczenia filtr�w DPF",
       "Nr projektu": "7/Lubs/2024"
     },
     {
@@ -2381,15 +2305,15 @@
       "Nr projektu": "2/KR/2025"
     },
     {
-      "Projekt": "Klej do wycieraczek z włóknem naturalnym",
+      "Projekt": "Klej do wycieraczek z w��knem naturalnym",
       "Nr projektu": "6/KR/2025"
     },
     {
-      "Projekt": "Poliol formułowany do pianek OCF klasy B2 do Flexivel",
+      "Projekt": "Poliol formu�owany do pianek OCF klasy B2 do Flexivel",
       "Nr projektu": "7/KR/2025"
     },
     {
-      "Projekt": "Opracowanie zamiennika produktów z serii Antykoks",
+      "Projekt": "Opracowanie zamiennika produkt�w z serii Antykoks",
       "Nr projektu": "2/KL/2025"
     },
     {
@@ -2401,7 +2325,7 @@
       "Nr projektu": "9/Exol/2025"
     },
     {
-      "Projekt": "Opracowanie i wdrożenie poliolu polieterowego do natrysku otwartokomórkowego",
+      "Projekt": "Opracowanie i wdro�enie poliolu polieterowego do natrysku otwartokom�rkowego",
       "Nr projektu": "13/KR/2025"
     },
     {
@@ -2429,7 +2353,7 @@
       "Nr projektu": "1/KF/2025"
     },
     {
-      "Projekt": "Stabilność barwy w Rokaminach",
+      "Projekt": "Stabilno�� barwy w Rokaminach",
       "Nr projektu": "21/Exol/2025"
     },
     {
@@ -2441,7 +2365,7 @@
       "Nr projektu": "23/Exol/2025"
     },
     {
-      "Projekt": "Półprodukty do ROKAnoli LP opartych o surowce krzepnące",
+      "Projekt": "P�produkty do ROKAnoli LP opartych o surowce krzepn�ce",
       "Nr projektu": "32/Exol/2025"
     },
     {
@@ -2461,7 +2385,7 @@
       "Nr projektu": "11/KL/2025"
     },
     {
-      "Projekt": "Ocena wykorzystania dodatku biopoliolu na bazie oleju rycynowego w płytach warstwowych - LEAF",
+      "Projekt": "Ocena wykorzystania dodatku biopoliolu na bazie oleju rycynowego w p�ytach warstwowych - LEAF",
       "Nr projektu": "20/KR/2025"
     },
     {
@@ -2473,12 +2397,20 @@
       "Nr projektu": "13/KL/2025"
     },
     {
-      "Projekt": "Zamiennik surfaktantu do produktu CHRYSO®Dem LS - ISY",
+      "Projekt": "Zamiennik surfaktantu do produktu CHRYSO�Dem LS - ISY",
       "Nr projektu": "1/Lubs/2025"
     },
     {
       "Projekt": "Polyester polyol for Flex, MW-2000, low viscosity",
       "Nr projektu": "23/KR/2025"
+    },
+    {
+      "Projekt": "ZOK 27",
+      "Nr projektu": "15/KL/2025"
+    },
+    {
+      "Projekt": "ROKAmer NP350",
+      "Nr projektu": "68/Exol/2025"
     },
     {
       "Projekt": "Produkt alternatywny dla DEOA",
@@ -2497,7 +2429,7 @@
       "Nr projektu": "74/Exol/2025"
     },
     {
-      "Projekt": "ROKAnol MT7E - modyfikacja właściwości zagęszczających",
+      "Projekt": "ROKAnol MT7E - modyfikacja w�a�ciwo�ci zag�szczaj�cych",
       "Nr projektu": "75/Exol/2025"
     },
     {
@@ -2505,15 +2437,19 @@
       "Nr projektu": "79/Exol/2025"
     },
     {
+      "Projekt": "ROKAmid MRZ4 HP",
+      "Nr projektu": "80/Exol/2025"
+    },
+    {
       "Projekt": "Rokolub 30-G-460",
       "Nr projektu": "19/KL/2025"
     },
     {
-      "Projekt": "Thorion 1 - fosforanu bis(2,2,2-trifluoroetylo) magnezu – Mg(BTFEP)2",
+      "Projekt": "Thorion 1 - fosforanu bis(2,2,2-trifluoroetylo) magnezu � Mg(BTFEP)2",
       "Nr projektu": "3/KF/2025"
     },
     {
-      "Projekt": "Thorion 2 - pochodna węglanu cyklotrifosfazenu",
+      "Projekt": "Thorion 2 - pochodna w�glanu cyklotrifosfazenu",
       "Nr projektu": "4/KF/2025"
     },
     {
@@ -2537,7 +2473,7 @@
       "Nr projektu": "102/Exol/2025"
     },
     {
-      "Projekt": "TEA roztwór w DEG",
+      "Projekt": "TEA roztw�r w DEG",
       "Nr projektu": "104/Exol/2025"
     },
     {
@@ -2549,8 +2485,12 @@
       "Nr projektu": "117/Exol/2025"
     },
     {
-      "Projekt": "Formulacje produktów do EV vehicles",
+      "Projekt": "Formulacje produkt�w do EV vehicles",
       "Nr projektu": "30/KL/2025"
+    },
+    {
+      "Projekt": "Czyszczenie maszynowe pod��g i obszar�w wielkopowierzchniowych",
+      "Nr projektu": "4/Exol/2026"
     },
     {
       "Projekt": "Zamiennik aplikacyjny Ethylanu 1008W",
@@ -2593,7 +2533,7 @@
       "Nr projektu": "4/KF/2026"
     },
     {
-      "Projekt": "Rofluid T1 - kwalifikacja produktu do sprzedaży",
+      "Projekt": "Rofluid T1 - kwalifikacja produktu do sprzeda�y",
       "Nr projektu": "16/KF/2026"
     },
     {
@@ -2601,11 +2541,15 @@
       "Nr projektu": "105/Exol/2026"
     },
     {
+      "Projekt": "ROKAcet HR7",
+      "Nr projektu": "112/Exol/2026"
+    },
+    {
       "Projekt": "Alkoksylowane  alkohole allilowe",
       "Nr projektu": "3/KR/2016"
     },
     {
-      "Projekt": "Nienasyconość propenylowa",
+      "Projekt": "Nienasycono�� propenylowa",
       "Nr projektu": "4/KR/2016"
     },
     {
@@ -2617,7 +2561,7 @@
       "Nr projektu": "2/KR/2017"
     },
     {
-      "Projekt": "Poliole polieterowe do żelu PU",
+      "Projekt": "Poliole polieterowe do �elu PU",
       "Nr projektu": "33/KR/2017"
     },
     {
@@ -2669,12 +2613,8 @@
       "Nr projektu": "54/Exol/2018"
     },
     {
-      "Projekt": "Rokolub FR T-46 ultra - niepalne płyny hydrauliczne typu HFDR",
+      "Projekt": "Rokolub FR T-46 ultra - niepalne p�yny hydrauliczne typu HFDR",
       "Nr projektu": "47/KF/2018"
-    },
-    {
-      "Projekt": "Potassium Cetyl Phosphate - ROKAdis 16K",
-      "Nr projektu": "65/Exol/2018"
     },
     {
       "Projekt": "Sulfonowane alfa olefiny",
@@ -2709,6 +2649,10 @@
       "Nr projektu": "3/Exol/2019"
     },
     {
+      "Projekt": "Zamiennik Ferdal Green",
+      "Nr projektu": "5/Exol/2019"
+    },
+    {
       "Projekt": "Rokanol LP610, C6-C10 EO+PO",
       "Nr projektu": "6/Exol/2019"
     },
@@ -2717,7 +2661,7 @@
       "Nr projektu": "9/Exol/2019"
     },
     {
-      "Projekt": "Nowy środek perlizujący - EXOpearl NB",
+      "Projekt": "Nowy �rodek perlizuj�cy - EXOpearl NB",
       "Nr projektu": "11/Exol/2019"
     },
     {
@@ -2769,15 +2713,15 @@
       "Nr projektu": "9/KF/2019"
     },
     {
-      "Projekt": "ROKwin 80 - Synteza w niższej temperaturze",
+      "Projekt": "ROKwin 80 - Synteza w ni�szej temperaturze",
       "Nr projektu": "83/Exol/2019"
     },
     {
-      "Projekt": "Syntetyczny środek gaśniczy 3% - Roteor M Plus",
+      "Projekt": "Syntetyczny �rodek ga�niczy 3% - Roteor M Plus",
       "Nr projektu": "85/Exol/2019"
     },
     {
-      "Projekt": "Polyether polyols for gels – soft sticky- SH00",
+      "Projekt": "Polyether polyols for gels � soft sticky- SH00",
       "Nr projektu": "8/KR/2019"
     },
     {
@@ -2837,7 +2781,7 @@
       "Nr projektu": "19/Exol/2020"
     },
     {
-      "Projekt": "System poliuretanowy do produkcji korpusów do uli",
+      "Projekt": "System poliuretanowy do produkcji korpus�w do uli",
       "Nr projektu": "1/Prodex/2020"
     },
     {
@@ -2849,7 +2793,7 @@
       "Nr projektu": "31/Exol/2020"
     },
     {
-      "Projekt": "Testy aplikacyjne surfaktantów w procesie polimeryzacji emulsyjnej",
+      "Projekt": "Testy aplikacyjne surfaktant�w w procesie polimeryzacji emulsyjnej",
       "Nr projektu": "35/Exol/2020"
     },
     {
@@ -2917,12 +2861,12 @@
       "Nr projektu": "129/Exol/2020"
     },
     {
-      "Projekt": "Rokolub AD 128",
-      "Nr projektu": "7/KF/2020"
-    },
-    {
       "Projekt": "Polikol 1500PF",
       "Nr projektu": "131/Exol/2020"
+    },
+    {
+      "Projekt": "ROKAcet HR60",
+      "Nr projektu": "135/Exol/2020"
     },
     {
       "Projekt": "ROKAnol T3",
@@ -2953,12 +2897,8 @@
       "Nr projektu": "175/Exol/2020"
     },
     {
-      "Projekt": "EXOcare TEW (EXOcare TE20) płatki dla Win Cosmetics",
+      "Projekt": "EXOcare TEW (EXOcare TE20) p�atki dla Win Cosmetics",
       "Nr projektu": "181/Exol/2020"
-    },
-    {
-      "Projekt": "POCl3 high pure - 6N/7N",
-      "Nr projektu": "12/KF/2020"
     },
     {
       "Projekt": "Rokolub MOS 32 na KOH",
@@ -2969,7 +2909,7 @@
       "Nr projektu": "191/Exol/2020"
     },
     {
-      "Projekt": "ROKAnol T25 płatki dla UL",
+      "Projekt": "ROKAnol T25 p�atki dla UL",
       "Nr projektu": "195/Exol/2020"
     },
     {
@@ -2989,15 +2929,15 @@
       "Nr projektu": "10/Exol/2021"
     },
     {
-      "Projekt": "EXOcare TE33 płatki dla LOccitane",
+      "Projekt": "EXOcare TE33 p�atki dla LOccitane",
       "Nr projektu": "12/Exol/2021"
     },
     {
-      "Projekt": "Rokochem 1133 optymalizacja składu",
+      "Projekt": "Rokochem 1133 optymalizacja sk�adu",
       "Nr projektu": "1/Lubs/2021"
     },
     {
-      "Projekt": "ROKAmer 1010R płatki",
+      "Projekt": "ROKAmer 1010R p�atki",
       "Nr projektu": "29/Exol/2021"
     },
     {
@@ -3013,7 +2953,7 @@
       "Nr projektu": "42/Exol/2021"
     },
     {
-      "Projekt": "Akceptacja nowych dostawców aminy do produkcji ROKAminy K30B",
+      "Projekt": "Akceptacja nowych dostawc�w aminy do produkcji ROKAminy K30B",
       "Nr projektu": "45/Exol/2021"
     },
     {
@@ -3093,7 +3033,7 @@
       "Nr projektu": "111/Exol/2021"
     },
     {
-      "Projekt": "\"DETEOR ME 3%- optymalizacja kosztów wytworzenia, - poprawa stabilności w -10°C\"\"\"",
+      "Projekt": "\"DETEOR ME 3%- optymalizacja koszt�w wytworzenia, - poprawa stabilno�ci w -10�C\"\"\"",
       "Nr projektu": "115/Exol/2021"
     },
     {
@@ -3141,7 +3081,7 @@
       "Nr projektu": "141/Exol/2021"
     },
     {
-      "Projekt": "PCE modyfikowany fosforem - Upłynniacz nowej generacji",
+      "Projekt": "PCE modyfikowany fosforem - Up�ynniacz nowej generacji",
       "Nr projektu": "7/KF/2021"
     },
     {
@@ -3149,7 +3089,7 @@
       "Nr projektu": "1/Exol/2022"
     },
     {
-      "Projekt": "Panele do systemów wentylacji o klasie palności E",
+      "Projekt": "Panele do system�w wentylacji o klasie palno�ci E",
       "Nr projektu": "1/Prodex/2022"
     },
     {
@@ -3159,6 +3099,10 @@
     {
       "Projekt": "System natryskowy - Odpowiednik S0540 na HFO",
       "Nr projektu": "4/Prodex/2022"
+    },
+    {
+      "Projekt": "Zamiennik Lutensol M5",
+      "Nr projektu": "6/Exol/2022"
     },
     {
       "Projekt": "Zamiennik Acrysol RM5000",
@@ -3177,7 +3121,11 @@
       "Nr projektu": "2/KR/2022"
     },
     {
-      "Projekt": "Nanocząstki fosforu",
+      "Projekt": "Rokanol TMP7R modyfikacja pod Alfa Smart Agro",
+      "Nr projektu": "13/Exol/2022"
+    },
+    {
+      "Projekt": "Nanocz�stki fosforu",
       "Nr projektu": "2/KF/2022"
     },
     {
@@ -3199,10 +3147,6 @@
     {
       "Projekt": "ROKAmer PP600",
       "Nr projektu": "23/Exol/2022"
-    },
-    {
-      "Projekt": "SULFOROKAnol N370",
-      "Nr projektu": "24/Exol/2022"
     },
     {
       "Projekt": "EXOlube 450X",
@@ -3229,10 +3173,6 @@
       "Nr projektu": "31/Exol/2022"
     },
     {
-      "Projekt": "Betainy - optymalizacja kosztów - modyfikacja surowcowa",
-      "Nr projektu": "33/Exol/2022"
-    },
-    {
       "Projekt": "EXOdis PC105 Zamiennik Silcosperse HLD-5",
       "Nr projektu": "34/Exol/2022"
     },
@@ -3257,7 +3197,7 @@
       "Nr projektu": "11/Prodex/2022"
     },
     {
-      "Projekt": "System do produkcji bloczków poliuretanowych",
+      "Projekt": "System do produkcji bloczk�w poliuretanowych",
       "Nr projektu": "12/Prodex/2022"
     },
     {
@@ -3269,7 +3209,7 @@
       "Nr projektu": "45/Exol/2022"
     },
     {
-      "Projekt": "Sacoflam 31201 Środki alternatywne",
+      "Projekt": "Sacoflam 31201 �rodki alternatywne",
       "Nr projektu": "1/Exol+KF/2022"
     },
     {
@@ -3281,10 +3221,6 @@
       "Nr projektu": "9/Lubs/2022"
     },
     {
-      "Projekt": "Rokolub 50-B-680",
-      "Nr projektu": "14/KR/2022"
-    },
-    {
       "Projekt": "EXOhib PN-264T - EXOhib-y- inhibitory korozji",
       "Nr projektu": "53/Exol/2022"
     },
@@ -3293,15 +3229,15 @@
       "Nr projektu": "54/Exol/2022"
     },
     {
-      "Projekt": "Formulacje czyszczące I&I  – produkty do utrzymania czystości w hotelach",
+      "Projekt": "Formulacje czyszcz�ce I&I  � produkty do utrzymania czysto�ci w hotelach",
       "Nr projektu": "63/Exol/2022"
     },
     {
-      "Projekt": "Formulacje piorące I&I  – ekologiczne produkty do prania",
+      "Projekt": "Formulacje pior�ce I&I  � ekologiczne produkty do prania",
       "Nr projektu": "64/Exol/2022"
     },
     {
-      "Projekt": "Produkty odkażające i dezynfekujące w branży hotelarskiej - aspekt prawny",
+      "Projekt": "Produkty odka�aj�ce i dezynfekuj�ce w bran�y hotelarskiej - aspekt prawny",
       "Nr projektu": "65/Exol/2022"
     },
     {
@@ -3317,7 +3253,7 @@
       "Nr projektu": "75/Exol/2022"
     },
     {
-      "Projekt": "Blendy EXOfos-ów _EPAW",
+      "Projekt": "Blendy EXOfos-�w _EPAW",
       "Nr projektu": "77/Exol/2022"
     },
     {
@@ -3341,7 +3277,7 @@
       "Nr projektu": "82/Exol/2022"
     },
     {
-      "Projekt": "Zwilżacz do PCE",
+      "Projekt": "Zwil�acz do PCE",
       "Nr projektu": "84/Exol/2022"
     },
     {
@@ -3365,28 +3301,24 @@
       "Nr projektu": "92/Exol/2022"
     },
     {
-      "Projekt": "Zawartość wolnego tlenku etylenu < 0,1 ppm",
+      "Projekt": "Zawarto�� wolnego tlenku etylenu < 0,1 ppm",
       "Nr projektu": "95/Exol/2022"
     },
     {
-      "Projekt": "Formulacje czyszczące I&I  – kuchenki i piekarniki restauracyjne",
+      "Projekt": "Formulacje czyszcz�ce I&I  � kuchenki i piekarniki restauracyjne",
       "Nr projektu": "99/Exol/2022"
     },
     {
-      "Projekt": "Procesy czyszczenia podczas recyklingu odpadów metalowych",
+      "Projekt": "Procesy czyszczenia podczas recyklingu odpad�w metalowych",
       "Nr projektu": "102/Exol/2022"
     },
     {
-      "Projekt": "Formulacje czyszczące I&I  – podłogi i blaty w branży restauracyjnej",
+      "Projekt": "Formulacje czyszcz�ce I&I  � pod�ogi i blaty w bran�y restauracyjnej",
       "Nr projektu": "103/Exol/2022"
     },
     {
       "Projekt": "Formulacje autocare",
       "Nr projektu": "104/Exol/2022"
-    },
-    {
-      "Projekt": "Sulforokanol L370/1 jako zamiennik STEOL CS 370-HA",
-      "Nr projektu": "106/Exol/2022"
     },
     {
       "Projekt": "Rokolub P-B-20",
@@ -3417,7 +3349,7 @@
       "Nr projektu": "119/Exol/2022"
     },
     {
-      "Projekt": "Merpoxen BGEP 2626",
+      "Projekt": "Merpoxen BGEP2626 / ROKAmer B2500",
       "Nr projektu": "121/Exol/2022"
     },
     {
@@ -3437,7 +3369,7 @@
       "Nr projektu": "3/Exol/2023"
     },
     {
-      "Projekt": "EXOfosy zneutralizowane aminą rozpuszczalne również w innych rozpuszczalnikach niż woda",
+      "Projekt": "EXOfosy zneutralizowane amin� rozpuszczalne r�wnie� w innych rozpuszczalnikach ni� woda",
       "Nr projektu": "4/Exol/2023"
     },
     {
@@ -3477,12 +3409,8 @@
       "Nr projektu": "14/Exol/2023"
     },
     {
-      "Projekt": "ROKAnolu L2L. _Sprawdzenie możliwości otrzymania etoksylatów WDH",
+      "Projekt": "ROKAnolu L2L. _Sprawdzenie mo�liwo�ci otrzymania etoksylat�w WDH",
       "Nr projektu": "16/Exol/2023"
-    },
-    {
-      "Projekt": "ROKAnol L6W MB",
-      "Nr projektu": "17/Exol/2023"
     },
     {
       "Projekt": "Merpoxen SMP 200 QL",
@@ -3501,7 +3429,7 @@
       "Nr projektu": "22/Exol/2023"
     },
     {
-      "Projekt": "Specjalistyczny Polieter dla hybrydowych powłok polimocznikowych",
+      "Projekt": "Specjalistyczny Polieter dla hybrydowych pow�ok polimocznikowych",
       "Nr projektu": "10/KR/2023"
     },
     {
@@ -3525,7 +3453,7 @@
       "Nr projektu": "33/Exol/2023"
     },
     {
-      "Projekt": "Zamiennik Dowfax DF-127",
+      "Projekt": "ROKAmer G3350 - Zamiennik Dowfax DF-127",
       "Nr projektu": "34/Exol/2023"
     },
     {
@@ -3541,7 +3469,7 @@
       "Nr projektu": "44/Exol/2023"
     },
     {
-      "Projekt": "PCE bazujący na HPEG 3000",
+      "Projekt": "PCE bazuj�cy na HPEG 3000",
       "Nr projektu": "1/KF/2023"
     },
     {
@@ -3561,7 +3489,7 @@
       "Nr projektu": "48/Exol/2023"
     },
     {
-      "Projekt": "Reaktywne plastyfikatory- dodatki monofunkcyjne do poliuretanów",
+      "Projekt": "Reaktywne plastyfikatory- dodatki monofunkcyjne do poliuretan�w",
       "Nr projektu": "19/KR/2023"
     },
     {
@@ -3573,23 +3501,23 @@
       "Nr projektu": "50/Exol/2023"
     },
     {
-      "Projekt": "Próba LAB 6309-1",
+      "Projekt": "Pr�ba LAB 6309-1",
       "Nr projektu": "52/Exol/2023"
     },
     {
-      "Projekt": "Rokanol LP2631- Próba LAB 6309-2",
+      "Projekt": "Rokanol LP2631- Pr�ba LAB 6309-2",
       "Nr projektu": "53/Exol/2023"
     },
     {
-      "Projekt": "Próba LAB 6309-3",
+      "Projekt": "Pr�ba LAB 6309-3",
       "Nr projektu": "54/Exol/2023"
     },
     {
-      "Projekt": "ROKAmer 2500 - Próba LAB 6309-4 Dowfaxem DF-124",
+      "Projekt": "ROKAmer 2500 - Pr�ba LAB 6309-4 Dowfaxem DF-124",
       "Nr projektu": "55/Exol/2023"
     },
     {
-      "Projekt": "L3/40 o wyższej substancji aktywnej (bez kosnerwantu)",
+      "Projekt": "L3/40 o wy�szej substancji aktywnej (bez kosnerwantu)",
       "Nr projektu": "56/Exol/2023"
     },
     {
@@ -3653,6 +3581,10 @@
       "Nr projektu": "75/Exol/2023"
     },
     {
+      "Projekt": "ROKAnol NL8W/95",
+      "Nr projektu": "76/Exol/2023"
+    },
+    {
       "Projekt": "EXOsoft 2EHC",
       "Nr projektu": "77/Exol/2023"
     },
@@ -3665,7 +3597,7 @@
       "Nr projektu": "78/Exol/2023"
     },
     {
-      "Projekt": "Poliole standardowe i dodatki do polioli z dużą zawartością tlenku etylenu",
+      "Projekt": "Poliole standardowe i dodatki do polioli z du�� zawarto�ci� tlenku etylenu",
       "Nr projektu": "22/KR/2023"
     },
     {
@@ -3685,10 +3617,6 @@
       "Nr projektu": "80/Exol/2023"
     },
     {
-      "Projekt": "Zamiennik dla Rewosoft TE 19",
-      "Nr projektu": "81/Exol/2023"
-    },
-    {
       "Projekt": "Polyester for Flex",
       "Nr projektu": "27/KR/2023"
     },
@@ -3703,10 +3631,6 @@
     {
       "Projekt": "MOS jako dodatek do oleju silnikowego",
       "Nr projektu": "11/Lubs/2023"
-    },
-    {
-      "Projekt": "Sulforokanol M225/1 pH, zamiennik Texapon K14S25W",
-      "Nr projektu": "84/Exol/2023"
     },
     {
       "Projekt": "Roflex R250",
@@ -3737,11 +3661,11 @@
       "Nr projektu": "Kokoamfooctanu sodu\""
     },
     {
-      "Projekt": "Surfaktant niskopieniący do formulacji czyszczacej stali.",
+      "Projekt": "Surfaktant niskopieni�cy do formulacji czyszczacej stali.",
       "Nr projektu": "101/Exol/2023"
     },
     {
-      "Projekt": "Laureth-7 Citrate",
+      "Projekt": "EXOsoft L7C Laureth-7 Citrate",
       "Nr projektu": "104/Exol/2023"
     },
     {
@@ -3757,7 +3681,7 @@
       "Nr projektu": "108/Exol/2023"
     },
     {
-      "Projekt": "EXOfos PC-006 - Zamiennik Servoxyl VPDZ6/100",
+      "Projekt": "EXOfos PC-006 - SERVOXYL� VPGZ 6/100",
       "Nr projektu": "111/Exol/2023"
     },
     {
@@ -3817,19 +3741,19 @@
       "Nr projektu": "137/Exol/2023"
     },
     {
-      "Projekt": "Zamiennik Imbentinu-SG-803",
+      "Projekt": "ROKAmer B2900, Zamiennik Imbentinu-SG-803",
       "Nr projektu": "139/Exol/2023"
     },
     {
-      "Projekt": "Klej do płyt LDF - KR",
+      "Projekt": "Klej do p�yt LDF - KR",
       "Nr projektu": "44/KR/2023"
     },
     {
-      "Projekt": "Klej do wełny - 2K, wypełniony",
+      "Projekt": "Klej do we�ny - 2K, wype�niony",
       "Nr projektu": "47/KR/2023"
     },
     {
-      "Projekt": "Dobór emulgatorów do preparatu antyadhezyjnego",
+      "Projekt": "Dob�r emulgator�w do preparatu antyadhezyjnego",
       "Nr projektu": "140/Exol/2023"
     },
     {
@@ -3869,7 +3793,7 @@
       "Nr projektu": "7/Exol/2024"
     },
     {
-      "Projekt": "Pian natryskowa otwarto-komórkowa o podwyższonej gęstości",
+      "Projekt": "Pian natryskowa otwarto-kom�rkowa o podwy�szonej g�sto�ci",
       "Nr projektu": "1/Prodex/2024"
     },
     {
@@ -3905,7 +3829,7 @@
       "Nr projektu": "8/KR/2024"
     },
     {
-      "Projekt": "MONITORING PRÓBEK",
+      "Projekt": "MONITORING PR�BEK",
       "Nr projektu": "2/CHEMAX/2024"
     },
     {
@@ -3929,19 +3853,19 @@
       "Nr projektu": "23/Exol/2024"
     },
     {
-      "Projekt": "Roflex T70L zawartość TPP < 0,1%",
+      "Projekt": "Roflex T70L zawarto�� TPP < 0,1%",
       "Nr projektu": "2/KF/2024"
     },
     {
-      "Projekt": "Roflex T45 zawartość TPP < 0,1%",
+      "Projekt": "Roflex T45 zawarto�� TPP < 0,1%",
       "Nr projektu": "3/KF/2024"
     },
     {
-      "Projekt": "Próba syntezy surfaktantów silikonowych",
+      "Projekt": "Pr�ba syntezy surfaktant�w silikonowych",
       "Nr projektu": "28/Exol/2024"
     },
     {
-      "Projekt": "Emulgatory do wosków/ antyadhezja",
+      "Projekt": "Emulgatory do wosk�w/ antyadhezja",
       "Nr projektu": "29/Exol/2024"
     },
     {
@@ -3957,7 +3881,7 @@
       "Nr projektu": "39/Exol/2024"
     },
     {
-      "Projekt": "Tensamin BWI Produkty do korekcji wody dla kotłowni gazowo-wodorowej EC",
+      "Projekt": "Tensamin BWI Produkty do korekcji wody dla kot�owni gazowo-wodorowej EC",
       "Nr projektu": "40/Exol/2024"
     },
     {
@@ -3985,16 +3909,12 @@
       "Nr projektu": "7/KF/2024"
     },
     {
-      "Projekt": "PCE HPEG 2400 dedykowany do cementów niskoemisyjnych",
+      "Projekt": "PCE HPEG 2400 dedykowany do cement�w niskoemisyjnych",
       "Nr projektu": "8/KF/2024"
     },
     {
-      "Projekt": "Testy emulgatorów pod recepturę asfaltową (papy) dla LTD",
+      "Projekt": "Testy emulgator�w pod receptur� asfaltow� (papy) dla LTD",
       "Nr projektu": "44/Exol/2024"
-    },
-    {
-      "Projekt": "ROSULFAN C15/PH",
-      "Nr projektu": "49/Exol/2024"
     },
     {
       "Projekt": "PEG-20000",
@@ -4017,7 +3937,7 @@
       "Nr projektu": "53/Exol/2024"
     },
     {
-      "Projekt": "Usuwanie pozostałości owadów i zanieczyszczeń drogowych z nadwozi samochodów - opracowanie formacji",
+      "Projekt": "Usuwanie pozosta�o�ci owad�w i zanieczyszcze� drogowych z nadwozi samochod�w - opracowanie formacji",
       "Nr projektu": "54/Exol/2024"
     },
     {
@@ -4093,11 +4013,7 @@
       "Nr projektu": "78/Exol/2024"
     },
     {
-      "Projekt": "ROKAcet R11R",
-      "Nr projektu": "80/Exol/2024"
-    },
-    {
-      "Projekt": "Trendy w branży AutoCare",
+      "Projekt": "Trendy w bran�y AutoCare",
       "Nr projektu": "81/Exol/2024"
     },
     {
@@ -4197,7 +4113,7 @@
       "Nr projektu": "113/Exol/2024"
     },
     {
-      "Projekt": "Badanie próbek referencyjnych z Rowis",
+      "Projekt": "Badanie pr�bek referencyjnych z Rowis",
       "Nr projektu": "114/Exol/2024"
     },
     {
@@ -4205,7 +4121,7 @@
       "Nr projektu": "115/Exol/2024"
     },
     {
-      "Projekt": "Płyn do czyszczenia powierzchni PU",
+      "Projekt": "P�yn do czyszczenia powierzchni PU",
       "Nr projektu": "4/Lubs/2024"
     },
     {
@@ -4249,7 +4165,7 @@
       "Nr projektu": "34/KR/2024"
     },
     {
-      "Projekt": "Długi polieter z dużą zawartością tlenku etylenu do Selena",
+      "Projekt": "D�ugi polieter z du�� zawarto�ci� tlenku etylenu do Selena",
       "Nr projektu": "35/KR/2024"
     },
     {
@@ -4257,11 +4173,11 @@
       "Nr projektu": "129/Exol/2024"
     },
     {
-      "Projekt": "Dobór demulgatora do przepracowanego oleju",
+      "Projekt": "Dob�r demulgatora do przepracowanego oleju",
       "Nr projektu": "130/Exol/2024"
     },
     {
-      "Projekt": "Żel do prania i płukania 2w1",
+      "Projekt": "�el do prania i p�ukania 2w1",
       "Nr projektu": "131/Exol/2024"
     },
     {
@@ -4277,7 +4193,7 @@
       "Nr projektu": "138/Exol/2024"
     },
     {
-      "Projekt": "Płynne kapsułki do zmywarek",
+      "Projekt": "P�ynne kapsu�ki do zmywarek",
       "Nr projektu": "139/Exol/2024"
     },
     {
@@ -4285,7 +4201,7 @@
       "Nr projektu": "140/Exol/2024"
     },
     {
-      "Projekt": "Plastyfikator AdPEG 1000-1500",
+      "Projekt": "ROFLEX PM 1000A Plastyfikator AdPEG 1000-1500",
       "Nr projektu": "10/KF/2024"
     },
     {
@@ -4305,7 +4221,7 @@
       "Nr projektu": "13/KF/2024"
     },
     {
-      "Projekt": "Wpływ stałych uniepalniaczy na jakość piany PIR",
+      "Projekt": "Wp�yw sta�ych uniepalniaczy na jako�� piany PIR",
       "Nr projektu": "37/KR/2024"
     },
     {
@@ -4329,7 +4245,7 @@
       "Nr projektu": "146/Exol/2024"
     },
     {
-      "Projekt": "Blendy olejów bazowych oraz formulacje syntetycznych środków smarowych do zastosowań przemysłowych",
+      "Projekt": "Blendy olej�w bazowych oraz formulacje syntetycznych �rodk�w smarowych do zastosowa� przemys�owych",
       "Nr projektu": "6/Lubs/2024"
     },
     {
@@ -4337,7 +4253,7 @@
       "Nr projektu": "147/Exol/2024"
     },
     {
-      "Projekt": "Formułowany poliol do laminacji PUR",
+      "Projekt": "Formu�owany poliol do laminacji PUR",
       "Nr projektu": "38/KR/2024"
     },
     {
@@ -4345,7 +4261,7 @@
       "Nr projektu": "148/Exol/2024"
     },
     {
-      "Projekt": "System piany elastycznej o wysokiej gęstości typu HR - maszyny rolnicze",
+      "Projekt": "System piany elastycznej o wysokiej g�sto�ci typu HR - maszyny rolnicze",
       "Nr projektu": "7/Prodex/2024"
     },
     {
@@ -4357,7 +4273,7 @@
       "Nr projektu": "9/Prodex/2024"
     },
     {
-      "Projekt": "Dobór surfaktantów dla Adfors",
+      "Projekt": "Dob�r surfaktant�w dla Adfors",
       "Nr projektu": "149/Exol/2024"
     },
     {
@@ -4365,7 +4281,7 @@
       "Nr projektu": "150/Exol/2024"
     },
     {
-      "Projekt": "Przyspieszacz wiązania betonu",
+      "Projekt": "Przyspieszacz wi�zania betonu",
       "Nr projektu": "151/Exol/2024"
     },
     {
@@ -4381,11 +4297,11 @@
       "Nr projektu": "1/KR/2025"
     },
     {
-      "Projekt": "Modyfikacja i wdrożenie propoksylatu gliceryny MW 700g/mol zgodnego z wymaganiami Soudal",
+      "Projekt": "Modyfikacja i wdro�enie propoksylatu gliceryny MW 700g/mol zgodnego z wymaganiami Soudal",
       "Nr projektu": "3/KR/2025"
     },
     {
-      "Projekt": "Poliole i prepolimery do żeli hydrofobowych PU",
+      "Projekt": "Poliole i prepolimery do �eli hydrofobowych PU",
       "Nr projektu": "4/KR/2025"
     },
     {
@@ -4393,7 +4309,7 @@
       "Nr projektu": "5/KR/2025"
     },
     {
-      "Projekt": "Bezcynkowy pakiet dodatków do olejów hydraulicznych",
+      "Projekt": "Bezcynkowy pakiet dodatk�w do olej�w hydraulicznych",
       "Nr projektu": "1/KL/2025"
     },
     {
@@ -4409,11 +4325,11 @@
       "Nr projektu": "3/KL/2025"
     },
     {
-      "Projekt": "Oleje i płyny hydrauliczne HFC, HFDU, HFDR_kontynuacja",
+      "Projekt": "Opracowanie formulacji cieczy typu HFDU o lepko�ci ISO VG:46 na bazie PAG",
       "Nr projektu": "4/KL/2025"
     },
     {
-      "Projekt": "Formulacje do przekładni przemysłowych - GEAR oils_kontynuacja",
+      "Projekt": "Formulacje do przek�adni przemys�owych - GEAR oils_kontynuacja",
       "Nr projektu": "5/KL/2025"
     },
     {
@@ -4421,7 +4337,7 @@
       "Nr projektu": "2/Exol/2025"
     },
     {
-      "Projekt": "Nowe środki dyspergujące do farb rozpuszczalnikowych",
+      "Projekt": "Nowe �rodki dysperguj�ce do farb rozpuszczalnikowych",
       "Nr projektu": "3/Exol/2025"
     },
     {
@@ -4445,7 +4361,7 @@
       "Nr projektu": "8/Exol/2025"
     },
     {
-      "Projekt": "Nowe izocyjaniany w aplikacji prepolimerów - walidacja nowych dostawców",
+      "Projekt": "Nowe izocyjaniany w aplikacji prepolimer�w - walidacja nowych dostawc�w",
       "Nr projektu": "10/KR/2025"
     },
     {
@@ -4453,7 +4369,7 @@
       "Nr projektu": "11/KR/2025"
     },
     {
-      "Projekt": "Rozgałęziony poliol na bazie oleju rycynowego",
+      "Projekt": "Rozga��ziony poliol na bazie oleju rycynowego",
       "Nr projektu": "12/KR/2025"
     },
     {
@@ -4473,7 +4389,7 @@
       "Nr projektu": "12/Exol/2025"
     },
     {
-      "Projekt": "ROKAmina® K30BA MB",
+      "Projekt": "ROKAmina� K30BA MB",
       "Nr projektu": "13/Exol/2025"
     },
     {
@@ -4505,7 +4421,7 @@
       "Nr projektu": "26/Exol/2025"
     },
     {
-      "Projekt": "Epufloor - składnik A z wypełniaczem i pigmentem",
+      "Projekt": "Epufloor - sk�adnik A z wype�niaczem i pigmentem",
       "Nr projektu": "17/KR/2025"
     },
     {
@@ -4525,7 +4441,7 @@
       "Nr projektu": "29/Exol/2025"
     },
     {
-      "Projekt": "Maxlube 155 - obniżenie temperatury reakcji",
+      "Projekt": "Maxlube 155 - obni�enie temperatury reakcji",
       "Nr projektu": "30/Exol/2025"
     },
     {
@@ -4581,7 +4497,7 @@
       "Nr projektu": "1/Prodex/2025"
     },
     {
-      "Projekt": "System natryskowy zamkniętokomórkowy spieniany wodą",
+      "Projekt": "System natryskowy zamkni�tokom�rkowy spieniany wod�",
       "Nr projektu": "2/Prodex/2025"
     },
     {
@@ -4589,23 +4505,23 @@
       "Nr projektu": "3/Prodex/2025"
     },
     {
-      "Projekt": "Wolnostartujący system zalewowy na bazie kwasu mrówkowego",
+      "Projekt": "Wolnostartuj�cy system zalewowy na bazie kwasu mr�wkowego",
       "Nr projektu": "4/Prodex/2025"
     },
     {
-      "Projekt": "System zalewowy do produkcji bloków PIR",
+      "Projekt": "System zalewowy do produkcji blok�w PIR",
       "Nr projektu": "5/Prodex/2025"
     },
     {
-      "Projekt": "Systemy pentanowe do produkcji bloków PUR/PIR",
+      "Projekt": "Systemy pentanowe do produkcji blok�w PUR/PIR",
       "Nr projektu": "6/Prodex/2025"
     },
     {
-      "Projekt": "System PUR do wypełnień prefabrykowanych ścian betonowych",
+      "Projekt": "System PUR do wype�nie� prefabrykowanych �cian betonowych",
       "Nr projektu": "7/Prodex/2025"
     },
     {
-      "Projekt": "System natryskowy o podwyższonej twardości do wytwarzania warstwy ochronnej",
+      "Projekt": "System natryskowy o podwy�szonej twardo�ci do wytwarzania warstwy ochronnej",
       "Nr projektu": "8/Prodex/2025"
     },
     {
@@ -4613,7 +4529,7 @@
       "Nr projektu": "45/Exol/2025"
     },
     {
-      "Projekt": "Nowe anionowe środki do emulsji bitumicznych",
+      "Projekt": "Nowe anionowe �rodki do emulsji bitumicznych",
       "Nr projektu": "46/Exol/2025"
     },
     {
@@ -4645,7 +4561,7 @@
       "Nr projektu": "50/Exol/2025"
     },
     {
-      "Projekt": "EXOcon GPod - Środek pianotwórczy dla Dalsan",
+      "Projekt": "EXOcon GPod - �rodek pianotw�rczy dla Dalsan",
       "Nr projektu": "51/Exol/2025"
     },
     {
@@ -4657,11 +4573,11 @@
       "Nr projektu": "53/Exol/2025"
     },
     {
-      "Projekt": "Pakiet dodatków do olejów hydraulicznych zawierający Zn",
+      "Projekt": "Pakiet dodatk�w do olej�w hydraulicznych zawieraj�cy Zn",
       "Nr projektu": "10/KL/2025"
     },
     {
-      "Projekt": "Pranie legowisk oraz usuwanie zabrudzeń pochodzących od zwierząt domowych z dywanów i tapicerek",
+      "Projekt": "Pranie legowisk oraz usuwanie zabrudze� pochodz�cych od zwierz�t domowych z dywan�w i tapicerek",
       "Nr projektu": "55/Exol/2025"
     },
     {
@@ -4729,19 +4645,11 @@
       "Nr projektu": "14/KL/2025"
     },
     {
-      "Projekt": "SIARKA 800 SC - Nowa receptura Ś.O.R (Agro)",
+      "Projekt": "SIARKA 800 SC - Nowa receptura �.O.R (Agro)",
       "Nr projektu": "67/Exol/2025"
     },
     {
-      "Projekt": "ZOK 27",
-      "Nr projektu": "15/KL/2025"
-    },
-    {
-      "Projekt": "ROKAmer NP350",
-      "Nr projektu": "68/Exol/2025"
-    },
-    {
-      "Projekt": "ROKAMINA K40HC- badanie nad obniżeniem sub.akty.",
+      "Projekt": "ROKAMINA K40HC- badanie nad obni�eniem sub.akty.",
       "Nr projektu": "69/Exol/2025"
     },
     {
@@ -4761,7 +4669,7 @@
       "Nr projektu": "71/Exol/2025"
     },
     {
-      "Projekt": "Antyadhezja do układów hybrydowych PU/guma",
+      "Projekt": "Antyadhezja do uk�ad�w hybrydowych PU/guma",
       "Nr projektu": "72/Exol/2025"
     },
     {
@@ -4773,16 +4681,12 @@
       "Nr projektu": "76/Exol/2025"
     },
     {
-      "Projekt": "ROKAnol G15 podczyszczany z jonów",
+      "Projekt": "ROKAnol G15 podczyszczany z jon�w",
       "Nr projektu": "77/Exol/2025"
     },
     {
       "Projekt": "Propozycja OD3R",
       "Nr projektu": "78/Exol/2025"
-    },
-    {
-      "Projekt": "ROKAmid MRZ4 HP",
-      "Nr projektu": "80/Exol/2025"
     },
     {
       "Projekt": "Zamiennik Deurowood NP7",
@@ -4817,7 +4721,7 @@
       "Nr projektu": "20/KL/2025"
     },
     {
-      "Projekt": "Chlorki kwasowe - CAC za pomocą SOCl2",
+      "Projekt": "Chlorki kwasowe - CAC za pomoc� SOCl2",
       "Nr projektu": "1/KC/2025"
     },
     {
@@ -4825,7 +4729,7 @@
       "Nr projektu": "87/Exol/2025"
     },
     {
-      "Projekt": "Chlorki kwasowe - LAC za pomocą SOCl2",
+      "Projekt": "Chlorki kwasowe - LAC za pomoc� SOCl2",
       "Nr projektu": "2/KC/2025"
     },
     {
@@ -4841,7 +4745,7 @@
       "Nr projektu": "91/Exol/2025"
     },
     {
-      "Projekt": "PCE na mieszanych monomerach – prefabrykacja.",
+      "Projekt": "PCE na mieszanych monomerach � prefabrykacja.",
       "Nr projektu": "5/KF/2025"
     },
     {
@@ -4857,11 +4761,11 @@
       "Nr projektu": "94/Exol/2025"
     },
     {
-      "Projekt": "Zamiennik WAlloxen STA 150",
+      "Projekt": "ROKAmin S15 - Zamiennik WAlloxen STA 150",
       "Nr projektu": "95/Exol/2025"
     },
     {
-      "Projekt": "Klej do gąbek o wysokiej lepkości - min. 15 000 MPas.",
+      "Projekt": "Klej do g�bek o wysokiej lepko�ci - min. 15 000 MPas.",
       "Nr projektu": "26/KR/2025"
     },
     {
@@ -4881,7 +4785,7 @@
       "Nr projektu": "10/Prodex/2025"
     },
     {
-      "Projekt": "System piany sztywnej do wypełnień dachu i drzwi w samochodach",
+      "Projekt": "System piany sztywnej do wype�nie� dachu i drzwi w samochodach",
       "Nr projektu": "11/Prodex/2025"
     },
     {
@@ -4889,15 +4793,15 @@
       "Nr projektu": "12/Prodex/2025"
     },
     {
-      "Projekt": "System piany elastycznej typu HR - środki ochrony indywidualnej",
+      "Projekt": "System piany elastycznej typu HR - �rodki ochrony indywidualnej",
       "Nr projektu": "13/Prodex/2025"
     },
     {
-      "Projekt": "System piany elastycznej typu HR zawierający bioskładniki",
+      "Projekt": "System piany elastycznej typu HR zawieraj�cy biosk�adniki",
       "Nr projektu": "14/Prodex/2025"
     },
     {
-      "Projekt": "Recykling włókien syntetycznych i mieszanek tekstylnych",
+      "Projekt": "Recykling w��kien syntetycznych i mieszanek tekstylnych",
       "Nr projektu": "27/KR/2025"
     },
     {
@@ -4921,7 +4825,7 @@
       "Nr projektu": "24/KL/2025"
     },
     {
-      "Projekt": "Rokolub 50-B-46 & 50-B-80 o obniżonej charakterystyce pienienia",
+      "Projekt": "Rokolub 50-B-46 & 50-B-80 o obni�onej charakterystyce pienienia",
       "Nr projektu": "25/KL/2025"
     },
     {
@@ -4969,11 +4873,11 @@
       "Nr projektu": "113/Exol/2025"
     },
     {
-      "Projekt": "Wdrożenie Rokopol MH2000 jako Rokolub do aplikacji lubrykantów",
+      "Projekt": "Wdro�enie Rokopol MH2000 jako Rokolub do aplikacji lubrykant�w",
       "Nr projektu": "26/KL/2025"
     },
     {
-      "Projekt": "System otwartokomórkowy o niskiej emisji LZO",
+      "Projekt": "System otwartokom�rkowy o niskiej emisji LZO",
       "Nr projektu": "15/Prodex/2025"
     },
     {
@@ -5001,7 +4905,7 @@
       "Nr projektu": "119/Exol/2025"
     },
     {
-      "Projekt": "Wdrożenie Rokolub MOS 680 na rynek US",
+      "Projekt": "Wdro�enie Rokolub MOS 680 na rynek US",
       "Nr projektu": "28/KL/2025"
     },
     {
@@ -5061,7 +4965,7 @@
       "Nr projektu": "34/KR/2025"
     },
     {
-      "Projekt": "Silikonowy adiuwant odpieniający - Agrii",
+      "Projekt": "Silikonowy adiuwant odpieniaj�cy - Agrii",
       "Nr projektu": "128/Exol/2025"
     },
     {
@@ -5073,7 +4977,7 @@
       "Nr projektu": "36/KR/2025"
     },
     {
-      "Projekt": "Testy dodatków (emulg. i odpieniacze) do asfaltu",
+      "Projekt": "Testy dodatk�w (emulg. i odpieniacze) do asfaltu",
       "Nr projektu": "129/Exol/2025"
     },
     {
@@ -5093,7 +4997,7 @@
       "Nr projektu": "31/KL/2025"
     },
     {
-      "Projekt": "Antystatyki zewnętrzne (natryskowe)",
+      "Projekt": "Antystatyki zewn�trzne (natryskowe)",
       "Nr projektu": "132/Exol/2025"
     },
     {
@@ -5125,7 +5029,7 @@
       "Nr projektu": "137/Exol/2025"
     },
     {
-      "Projekt": "System do wzmacniania fundamentów oraz podnoszenia i wypoziomowania płyt betonowych",
+      "Projekt": "System do wzmacniania fundament�w oraz podnoszenia i wypoziomowania p�yt betonowych",
       "Nr projektu": "16/Prodex/2025"
     },
     {
@@ -5137,7 +5041,7 @@
       "Nr projektu": "1/Exol+KF/2026"
     },
     {
-      "Projekt": "Aplikacyjne zamienniki dla alkoksylowanych żywic formaldehydowo-alkilofenolowych",
+      "Projekt": "Aplikacyjne zamienniki dla alkoksylowanych �ywic formaldehydowo-alkilofenolowych",
       "Nr projektu": "1/Exol/2026"
     },
     {
@@ -5149,7 +5053,7 @@
       "Nr projektu": "3/Exol/2026"
     },
     {
-      "Projekt": "Klej baza do nawierzchni sportowej SBR do aplikacji w trudnych  warunkach - obecności wody",
+      "Projekt": "Klej baza do nawierzchni sportowej SBR do aplikacji w trudnych  warunkach - obecno�ci wody",
       "Nr projektu": "1/KR/2026"
     },
     {
@@ -5161,19 +5065,15 @@
       "Nr projektu": "3/KR/2026"
     },
     {
-      "Projekt": "Czyszczenie maszynowe podłóg i obszarów wielkopowierzchniowych",
-      "Nr projektu": "4/Exol/2026"
-    },
-    {
       "Projekt": "EP3210.01",
       "Nr projektu": "4/KR/2026"
     },
     {
-      "Projekt": "Klej do klejenia zmymaków do mycia naczyń dla YORK",
+      "Projekt": "Klej do klejenia zmymak�w do mycia naczy� dla YORK",
       "Nr projektu": "5/KR/2026"
     },
     {
-      "Projekt": "Dobór demulgatora pod przepracowany olej do frytury",
+      "Projekt": "Dob�r demulgatora pod przepracowany olej do frytury",
       "Nr projektu": "5/Exol/2026"
     },
     {
@@ -5185,7 +5085,7 @@
       "Nr projektu": "7/Exol/2026"
     },
     {
-      "Projekt": "Emulgatory do żywic epoksydowych",
+      "Projekt": "Emulgatory do �ywic epoksydowych",
       "Nr projektu": "8/Exol/2026"
     },
     {
@@ -5245,7 +5145,7 @@
       "Nr projektu": "21/Exol/2026"
     },
     {
-      "Projekt": "Produkty do czyszczenia i pielęgnacji nagrobków",
+      "Projekt": "Produkty do czyszczenia i piel�gnacji nagrobk�w",
       "Nr projektu": "22/Exol/2026"
     },
     {
@@ -5253,7 +5153,7 @@
       "Nr projektu": "23/Exol/2026"
     },
     {
-      "Projekt": "System do chłodni samochodowych",
+      "Projekt": "System do ch�odni samochodowych",
       "Nr projektu": "1/Prodex/2026"
     },
     {
@@ -5305,7 +5205,7 @@
       "Nr projektu": "12/KR/2026"
     },
     {
-      "Projekt": "Dobór odpieniacza do produktów Rofluid HP2 oraz HP4",
+      "Projekt": "Dob�r odpieniacza do produkt�w Rofluid HP2 oraz HP4",
       "Nr projektu": "1/KF/2026"
     },
     {
@@ -5313,7 +5213,7 @@
       "Nr projektu": "34/Exol/2026"
     },
     {
-      "Projekt": "Agrii - ulepszanie kondycjonerów wody",
+      "Projekt": "Agrii - ulepszanie kondycjoner�w wody",
       "Nr projektu": "35/Exol/2026"
     },
     {
@@ -5341,7 +5241,7 @@
       "Nr projektu": "3/KL/2026"
     },
     {
-      "Projekt": "Oleje do kompresorów_kontynuacja",
+      "Projekt": "Oleje do kompresor�w_kontynuacja",
       "Nr projektu": "4/KL/2026"
     },
     {
@@ -5349,11 +5249,11 @@
       "Nr projektu": "43/Exol/2026"
     },
     {
-      "Projekt": "Shole, emulgator pod estry olejów",
+      "Projekt": "Shole, emulgator pod estry olej�w",
       "Nr projektu": "44/Exol/2026"
     },
     {
-      "Projekt": "Układ dyspergujący pod farby silikatowe",
+      "Projekt": "Uk�ad dysperguj�cy pod farby silikatowe",
       "Nr projektu": "45/Exol/2026"
     },
     {
@@ -5361,19 +5261,19 @@
       "Nr projektu": "13/KR/2026"
     },
     {
-      "Projekt": "Seria EXOstat w żywicach (duroplasty)",
+      "Projekt": "Seria EXOstat w �ywicach (duroplasty)",
       "Nr projektu": "46/Exol/2026"
     },
     {
-      "Projekt": "System natryskowy dedykowany do izolacji podłogowych - HFO+woda",
+      "Projekt": "System natryskowy dedykowany do izolacji pod�ogowych - HFO+woda",
       "Nr projektu": "2/Prodex/2026"
     },
     {
-      "Projekt": "Odporny na korozję w wodzie morskiej modyfikowany Rokolub 50-B",
+      "Projekt": "Odporny na korozj� w wodzie morskiej modyfikowany Rokolub 50-B",
       "Nr projektu": "5/KL/2026"
     },
     {
-      "Projekt": "Zbadanie wpływu budowy chemicznej PAG na zdolność do absorpcji wody bez zmiany lepkości",
+      "Projekt": "Zbadanie wp�ywu budowy chemicznej PAG na zdolno�� do absorpcji wody bez zmiany lepko�ci",
       "Nr projektu": "6/KL/2026"
     },
     {
@@ -5429,7 +5329,7 @@
       "Nr projektu": "51/Exol/2026"
     },
     {
-      "Projekt": "Badanie próbek referencyjnych dla Loreal Polska",
+      "Projekt": "Badanie pr�bek referencyjnych dla Loreal Polska",
       "Nr projektu": "52/Exol/2026"
     },
     {
@@ -5473,7 +5373,7 @@
       "Nr projektu": "16/KR/2026"
     },
     {
-      "Projekt": "Wsparcie produkcji - środki pianotwórcze pod k-g",
+      "Projekt": "Wsparcie produkcji - �rodki pianotw�rcze pod k-g",
       "Nr projektu": "59/Exol/2026"
     },
     {
@@ -5489,7 +5389,7 @@
       "Nr projektu": "8/KF/2026"
     },
     {
-      "Projekt": "Roflam GW jako uniepalniacz do tkanin i włóknin",
+      "Projekt": "Roflam GW jako uniepalniacz do tkanin i w��knin",
       "Nr projektu": "9/KF/2026"
     },
     {
@@ -5497,7 +5397,7 @@
       "Nr projektu": "10/KF/2026"
     },
     {
-      "Projekt": "Ethoxylated coco alkyl amines (20 – 25 EO)",
+      "Projekt": "Ethoxylated coco alkyl amines (20 � 25 EO)",
       "Nr projektu": "60/Exol/2026"
     },
     {
@@ -5505,7 +5405,7 @@
       "Nr projektu": "61/Exol/2026"
     },
     {
-      "Projekt": "Dobór formulacji pod normę kolejnictwa EN HL 45545 (wymaganie R21)",
+      "Projekt": "Dob�r formulacji pod norm� kolejnictwa EN HL 45545 (wymaganie R21)",
       "Nr projektu": "11/KF/2026"
     },
     {
@@ -5521,11 +5421,11 @@
       "Nr projektu": "64/Exol/2026"
     },
     {
-      "Projekt": "Testy aplikacyjne w wodorozcieńczalnych kolorantach",
+      "Projekt": "Testy aplikacyjne w wodorozcie�czalnych kolorantach",
       "Nr projektu": "65/Exol/2026"
     },
     {
-      "Projekt": "Wytrzymałości wczesne betonów - optymalizacja Rofluidu HP2/4 oraz badania porównawcze",
+      "Projekt": "Wytrzyma�o�ci wczesne beton�w - optymalizacja Rofluidu HP2/4 oraz badania por�wnawcze",
       "Nr projektu": "12/KF/2026"
     },
     {
@@ -5533,7 +5433,7 @@
       "Nr projektu": "13/KF/2026"
     },
     {
-      "Projekt": "Opracowanie kleju do gąbek o krótszym czasie otwartym",
+      "Projekt": "Opracowanie kleju do g�bek o kr�tszym czasie otwartym",
       "Nr projektu": "17/KR/2026"
     },
     {
@@ -5549,11 +5449,11 @@
       "Nr projektu": "68/Exol/2026"
     },
     {
-      "Projekt": "Neutralizacja odcieków",
+      "Projekt": "Neutralizacja odciek�w",
       "Nr projektu": "14/KF/2026"
     },
     {
-      "Projekt": "Neutralizacja międzyfazy z Roflexu 50",
+      "Projekt": "Neutralizacja mi�dzyfazy z Roflexu 50",
       "Nr projektu": "15/KF/2026"
     },
     {
@@ -5581,11 +5481,11 @@
       "Nr projektu": "15/KL/2026"
     },
     {
-      "Projekt": "EXOstat S5 - antystatyk zewnętrzny",
+      "Projekt": "EXOstat S5 - antystatyk zewn�trzny",
       "Nr projektu": "71/Exol/2026"
     },
     {
-      "Projekt": "EXOstat S40 - antystatyk zewnętrzny",
+      "Projekt": "EXOstat S40 - antystatyk zewn�trzny",
       "Nr projektu": "72/Exol/2026"
     },
     {
@@ -5633,11 +5533,11 @@
       "Nr projektu": "22/KR/2026"
     },
     {
-      "Projekt": "Poliester do FFL o niskiej lepkości",
+      "Projekt": "Poliester do FFL o niskiej lepko�ci",
       "Nr projektu": "23/KR/2026"
     },
     {
-      "Projekt": "ROKAnol IT40 płatki",
+      "Projekt": "ROKAnol IT40 p�atki",
       "Nr projektu": "75/Exol/2026"
     },
     {
@@ -5645,7 +5545,7 @@
       "Nr projektu": "24/KR/2026"
     },
     {
-      "Projekt": "Poprawa stabilności emulsji ROKAcetu R11",
+      "Projekt": "Poprawa stabilno�ci emulsji ROKAcetu R11",
       "Nr projektu": "76/Exol/2026"
     },
     {
@@ -5653,23 +5553,23 @@
       "Nr projektu": "77/Exol/2026"
     },
     {
-      "Projekt": "Ocena palności tkanin powlekanych z dodatkiem Roflex T45 / 50 / T70 / R250 dla klienta Tagrel",
+      "Projekt": "Ocena palno�ci tkanin powlekanych z dodatkiem Roflex T45 / 50 / T70 / R250 dla klienta Tagrel",
       "Nr projektu": "19/KF/2026"
     },
     {
-      "Projekt": "Badanie próbek referencyjnych dla Daymsa (Hiszpania)",
+      "Projekt": "Badanie pr�bek referencyjnych dla Daymsa (Hiszpania)",
       "Nr projektu": "78/Exol/2026"
     },
     {
-      "Projekt": "Badanie próbek referencyjnych dla BR.O (Brazylia)",
+      "Projekt": "Badanie pr�bek referencyjnych dla BR.O (Brazylia)",
       "Nr projektu": "79/Exol/2026"
     },
     {
-      "Projekt": "Prepolymer do opatrunków polimerowych na złamania- Ligatio",
+      "Projekt": "Prepolymer do opatrunk�w polimerowych na z�amania- Ligatio",
       "Nr projektu": "25/KR/2026"
     },
     {
-      "Projekt": "Olej z robaków",
+      "Projekt": "Olej z robak�w",
       "Nr projektu": "80/Exol/2026"
     },
     {
@@ -5685,7 +5585,7 @@
       "Nr projektu": "26/KR/2026"
     },
     {
-      "Projekt": "ROKATEND LS- poprawa jakości produktu",
+      "Projekt": "ROKATEND LS- poprawa jako�ci produktu",
       "Nr projektu": "82/Exol/2026"
     },
     {
@@ -5713,7 +5613,7 @@
       "Nr projektu": "87/Exol/2026"
     },
     {
-      "Projekt": "Tetrols MW 4K on pentaerytrytolu metodą propoksylowanego pentaerytrytolu",
+      "Projekt": "Tetrols MW 4K on pentaerytrytolu metod� propoksylowanego pentaerytrytolu",
       "Nr projektu": "27/KR/2026"
     },
     {
@@ -5729,11 +5629,11 @@
       "Nr projektu": "88/Exol/2026"
     },
     {
-      "Projekt": "Ekonomiczna piana natryskowa otwarto-komórkowa",
+      "Projekt": "Ekonomiczna piana natryskowa otwarto-kom�rkowa",
       "Nr projektu": "3/Prodex/2026"
     },
     {
-      "Projekt": "System zalewowy do wytwarzania wałków drukarskich",
+      "Projekt": "System zalewowy do wytwarzania wa�k�w drukarskich",
       "Nr projektu": "4/Prodex/2026"
     },
     {
@@ -5765,11 +5665,11 @@
       "Nr projektu": "93/Exol/2026"
     },
     {
-      "Projekt": "Sorbeth-30",
+      "Projekt": "ROKAnol SO30 / Sorbeth-30",
       "Nr projektu": "94/Exol/2026"
     },
     {
-      "Projekt": "Sorbeth-40",
+      "Projekt": "ROKAnol SO40 / Sorbeth-40",
       "Nr projektu": "95/Exol/2026"
     },
     {
@@ -5777,7 +5677,7 @@
       "Nr projektu": "96/Exol/2026"
     },
     {
-      "Projekt": "Zamiennik AlphaLETT 245",
+      "Projekt": "EXOwet AG-51B - Zamiennik AlphaLETT 245",
       "Nr projektu": "97/Exol/2026"
     },
     {
@@ -5805,7 +5705,7 @@
       "Nr projektu": "103/Exol/2026"
     },
     {
-      "Projekt": "Śr. gaśniczy - klasa B w w. wodociąg.",
+      "Projekt": "�r. ga�niczy - klasa B w w. wodoci�g.",
       "Nr projektu": "104/Exol/2026"
     },
     {
@@ -5821,7 +5721,7 @@
       "Nr projektu": "25/KL/2026"
     },
     {
-      "Projekt": "Żele poliuretanowe do poduszek poliuretanowych",
+      "Projekt": "�ele poliuretanowe do poduszek poliuretanowych",
       "Nr projektu": "30/KR/2026"
     },
     {
@@ -5841,11 +5741,11 @@
       "Nr projektu": "108/Exol/2026"
     },
     {
-      "Projekt": "Roflam OA-20 - badania na reaktorze przepływowym",
+      "Projekt": "Roflam OA-20 - badania na reaktorze przep�ywowym",
       "Nr projektu": "1/KF+KR/2026"
     },
     {
-      "Projekt": "Roflam OR-20 - badania na reaktorze przepływowym",
+      "Projekt": "Roflam OR-20 - badania na reaktorze przep�ywowym",
       "Nr projektu": "2/KF+KR/2026"
     },
     {
@@ -5853,7 +5753,7 @@
       "Nr projektu": "31/KR/2026"
     },
     {
-      "Projekt": "Odpowiednik kleju Active Play AS H 8009 wytworzony na bazie alternatywnych surowców",
+      "Projekt": "Odpowiednik kleju Active Play AS H 8009 wytworzony na bazie alternatywnych surowc�w",
       "Nr projektu": "32/KR/2026"
     },
     {
@@ -5869,15 +5769,11 @@
       "Nr projektu": "111/Exol/2026"
     },
     {
-      "Projekt": "ROKAcet HR7",
-      "Nr projektu": "112/Exol/2026"
-    },
-    {
       "Projekt": "Zamiennik Hedicol EM 240",
       "Nr projektu": "113/Exol/2026"
     },
     {
-      "Projekt": "Składnik B do spieniania elastycznych pianek formowanych",
+      "Projekt": "Sk�adnik B do spieniania elastycznych pianek formowanych",
       "Nr projektu": "33/KR/2026"
     },
     {
@@ -5917,7 +5813,7 @@
       "Nr projektu": "118/Exol/2026"
     },
     {
-      "Projekt": "Ocena możliwości zastosowania HPEG2400 (PCC Exol) do produkcji PCE",
+      "Projekt": "Ocena mo�liwo�ci zastosowania HPEG2400 (PCC Exol) do produkcji PCE",
       "Nr projektu": "21/KF/2026"
     },
     {
@@ -5925,11 +5821,11 @@
       "Nr projektu": "34/KR/2026"
     },
     {
-      "Projekt": "Wytrzymałości wczesne zapraw z PCE – metodyka badań i analiza porównawcza",
+      "Projekt": "Wytrzyma�o�ci wczesne zapraw z PCE � metodyka bada� i analiza por�wnawcza",
       "Nr projektu": "22/KF/2026"
     },
     {
-      "Projekt": "Dobór produktu względem parametrów aplikacyjnych dla estru fosforowego (EXOfos PB-184)",
+      "Projekt": "Dob�r produktu wzgl�dem parametr�w aplikacyjnych dla estru fosforowego (EXOfos PB-184)",
       "Nr projektu": "31/KL/2026"
     },
     {
@@ -5945,11 +5841,11 @@
       "Nr projektu": "32/KL/2026"
     },
     {
-      "Projekt": "Pasta AS FR - modyfikacja składu pod Bfl-s1 - do flooringu",
+      "Projekt": "Pasta AS FR - modyfikacja sk�adu pod Bfl-s1 - do flooringu",
       "Nr projektu": "35/KR/2026"
     },
     {
-      "Projekt": "Rofluid HP - wpływ dodatków jonowych na wytrzymałość wczesną betonów i zapraw",
+      "Projekt": "Rofluid HP - wp�yw dodatk�w jonowych na wytrzyma�o�� wczesn� beton�w i zapraw",
       "Nr projektu": "23/KF/2026"
     },
     {
@@ -5957,11 +5853,11 @@
       "Nr projektu": "121/Exol/2026"
     },
     {
-      "Projekt": "Nowa wersja katalizatora do iniekcji wysokociśnieniowej",
+      "Projekt": "Nowa wersja katalizatora do iniekcji wysokoci�nieniowej",
       "Nr projektu": "36/KR/2026"
     },
     {
-      "Projekt": "PU żel na bazie oleju rycynowego",
+      "Projekt": "PU �el na bazie oleju rycynowego",
       "Nr projektu": "37/KR/2026"
     },
     {
@@ -5991,6 +5887,110 @@
     {
       "Projekt": "Synergen W06",
       "Nr projektu": "125/Exol/2026"
+    },
+    {
+      "Projekt": "Zamiennik Emulsogenu MTP-010",
+      "Nr projektu": "33/KL/2026"
+    },
+    {
+      "Projekt": "Wprowadzenie stabilizatora hydrolitycznego do badanych uk�ad�w DEC-PAGs.",
+      "Nr projektu": "34/KL/2026"
+    },
+    {
+      "Projekt": "Zamiennik Sabopal TA 11",
+      "Nr projektu": "126/Exol/2026"
+    },
+    {
+      "Projekt": "klej do zmielonego w��kna tekstylnego (z obuwia)",
+      "Nr projektu": "40/KR/2026"
+    },
+    {
+      "Projekt": "Nowa wersja Rokanate M PE 1503 bez chloroparafiny",
+      "Nr projektu": "41/KR/2026"
+    },
+    {
+      "Projekt": "Preparaty do mycia opryskiwaczy",
+      "Nr projektu": "127/Exol/2026"
+    },
+    {
+      "Projekt": "EP3000.01",
+      "Nr projektu": "42/KR/2026"
+    },
+    {
+      "Projekt": "Odpowiednik poliolu 24WB03",
+      "Nr projektu": "43/KR/2026"
+    },
+    {
+      "Projekt": "HR SAN/PIPA poliol z mieszanym silikonem",
+      "Nr projektu": "44/KR/2026"
+    },
+    {
+      "Projekt": "ABSNa 55",
+      "Nr projektu": "128/Exol/2026"
+    },
+    {
+      "Projekt": "Dob�r formulacji pianek poliuretanowych pod k�tem wymaga� normy kolejowej EN 45545-2",
+      "Nr projektu": "25/KF/2026"
+    },
+    {
+      "Projekt": "Zagospodarowanie naftalenu z �apacza odgaz�w R601",
+      "Nr projektu": "26/KF/2026"
+    },
+    {
+      "Projekt": "POLIkol 6000 pastylki",
+      "Nr projektu": "129/Exol/2026"
+    },
+    {
+      "Projekt": "Paged - �rodek zwil�ajacy",
+      "Nr projektu": "130/Exol/2026"
+    },
+    {
+      "Projekt": "Uniepalniacze do impregnacji drewna",
+      "Nr projektu": "27/KF/2026"
+    },
+    {
+      "Projekt": "Ocena odpieniaczy PCC Exol dozowanych bezpo�rednio do betonu",
+      "Nr projektu": "28/KF/2026"
+    },
+    {
+      "Projekt": "HEMA-P � fosforanowy monomer do syntezy PCE",
+      "Nr projektu": "29/KF/2026"
+    },
+    {
+      "Projekt": "Zamiennik Geronol MS",
+      "Nr projektu": "131/Exol/2026"
+    },
+    {
+      "Projekt": "PEG-400 monolaurate",
+      "Nr projektu": "132/Exol/2026"
+    },
+    {
+      "Projekt": "Zamiennik XB2051",
+      "Nr projektu": "133/Exol/2026"
+    },
+    {
+      "Projekt": "Formulacje CIP i OPC dla Interglobal",
+      "Nr projektu": "134/Exol/2026"
+    },
+    {
+      "Projekt": "Deemulgator dla ELPAR",
+      "Nr projektu": "135/Exol/2026"
+    },
+    {
+      "Projekt": "EXOlat C50 w wersji kwa�nej",
+      "Nr projektu": "136/Exol/2026"
+    },
+    {
+      "Projekt": "Zamiennik ISOGIFRAN 13/15 M 80%",
+      "Nr projektu": "137/Exol/2026"
+    },
+    {
+      "Projekt": "Poliol aminowo-cukrowy do natrysku",
+      "Nr projektu": "45/KR/2026"
+    },
+    {
+      "Projekt": "Badanie pr�bek referencyjnych dla DPV (Brazylia)",
+      "Nr projektu": "138/Exol/2026"
     },
     {
       "Projekt": "Nie dotyczy",
